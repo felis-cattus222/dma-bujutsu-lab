@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>歩法の力学（接地・推進・方向転換）｜DMA武術ラボ</title>
+<meta name="description" content="歩行を倒立振子として読み、接地の制動と後脚の推進、歩幅と歩隔、スピンターンとステップターンの方向転換を解説。Donelanらの歩幅研究、歩行開始の予測的姿勢調節、横方向バランスの知見と稽古での確認方法も扱います。">
+<link rel="canonical" href="https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-walking.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DMA武術ラボ">
+<meta property="og:title" content="歩法の力学（接地・推進・方向転換）｜DMA武術ラボ">
+<meta property="og:description" content="歩行を倒立振子として読み、接地の制動と後脚の推進、歩幅と歩隔、スピンターンとステップターンの方向転換を解説。Donelanらの歩幅研究、歩行開始の予測的姿勢調節、横方向バランスの知見と稽古での確認方法も扱います。">
+<meta property="og:url" content="https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-walking.html">
+<meta property="og:image" content="https://felis-cattus222.github.io/dma-bujutsu-lab/img/top-biomechanics.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://felis-cattus222.github.io/dma-bujutsu-lab/img/top-biomechanics.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta name="google-site-verification" content="t9t3j8rCoSz4DWg8ylktuEGbVX-RqLjXez0lJ0F6ABY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C2QGNQ0S89"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-C2QGNQ0S89');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "歩法の力学（接地・推進・方向転換）", "description": "歩行を倒立振子として読み、接地の制動と後脚の推進、歩幅と歩隔、スピンターンとステップターンの方向転換を解説。Donelanらの歩幅研究、歩行開始の予測的姿勢調節、横方向バランスの知見と稽古での確認方法も扱います。", "url": "https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-walking.html", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "DMA武術ラボ", "url": "https://felis-cattus222.github.io/dma-bujutsu-lab/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://felis-cattus222.github.io/dma-bujutsu-lab/"}, {"@type": "ListItem", "position": 2, "name": "バイオメカニクス", "item": "https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics.html"}, {"@type": "ListItem", "position": 3, "name": "歩法の力学"}]}</script>
+</head>
+<body class="article-page">
+<header class="site"><div class="wrap">
+<a class="logo" href="index.html">DMA武術ラボ<small>武術のバイオメカニクスと経絡</small></a>
+<nav class="main"><a href="index.html">トップ</a><a href="about.html">団体紹介</a><a href="activities.html">活動</a><a href="biomechanics.html" aria-current="page">バイオメカニクス</a><a href="keiraku.html">経絡と武術</a><a href="editorial-policy.html">編集方針</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="index.html">トップ</a> &gt; <a href="biomechanics.html">バイオメカニクス</a> &gt; 歩法の力学</p>
+<div class="article-layout"><aside class="toc-aside"><nav class="toc" aria-label="目次"><p class="toc-title">目次</p><ol><li><a href="#sec-1">概要 — 歩くとは、倒れては受け止めることの繰り返し</a></li><li><a href="#sec-2">仕組み — 倒立振子、制動と推進、横方向の制御</a></li><li><a href="#sec-3">武術動作への適用 — 摺り足・送り足・継ぎ足を読み直す</a></li><li><a href="#sec-4">研究知見 — 査読研究から読めること</a></li><li><a href="#sec-5">稽古での確認 — 検証ドリル</a></li><li><a href="#sec-6">経絡の物差しで見ると</a></li><li><a href="#sec-7">注意・限界</a></li></ol></nav></aside><div class="article-main"><details class="toc toc-details"><summary>目次</summary><ol><li><a href="#sec-1">概要 — 歩くとは、倒れては受け止めることの繰り返し</a></li><li><a href="#sec-2">仕組み — 倒立振子、制動と推進、横方向の制御</a></li><li><a href="#sec-3">武術動作への適用 — 摺り足・送り足・継ぎ足を読み直す</a></li><li><a href="#sec-4">研究知見 — 査読研究から読めること</a></li><li><a href="#sec-5">稽古での確認 — 検証ドリル</a></li><li><a href="#sec-6">経絡の物差しで見ると</a></li><li><a href="#sec-7">注意・限界</a></li></ol></details>
+<h1>歩法の力学 — 接地・推進・方向転換を身体力学で読む</h1>
+<p class="lead">歩法は、足の運び方の型である前に、重心を運ぶ力学の連続です。一歩ごとに重心は弧を描いて進み、接地では速度の向きが切り替わり、方向を変える場面では横方向の力が必要になります。摺り足、送り足、継ぎ足といった伝統的な歩法の違いも、接地の仕方、歩幅と歩隔、重心の高さの保ち方として読み直すことができます。</p>
+
+<figure class="diagram">
+<svg viewBox="0 0 560 290" width="100%" style="max-width:560px" role="img" aria-label="歩行の倒立振子と制動・推進の模式図">
+  <defs><marker id="aw1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#8a2f2b"/></marker>
+  <marker id="aw2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#b08d3c"/></marker></defs>
+  <line x1="30" y1="238" x2="530" y2="238" stroke="#1c2430" stroke-width="2"/>
+  <path d="M150 150 Q280 78 410 150" fill="none" stroke="#5b6572" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="280" cy="105" r="9" fill="#8a2f2b"/>
+  <text x="248" y="82" font-size="13" fill="#8a2f2b">重心の弧</text>
+  <line x1="280" y1="105" x2="150" y2="238" stroke="#1c2430" stroke-width="2.5"/>
+  <line x1="280" y1="105" x2="410" y2="238" stroke="#1c2430" stroke-width="2.5"/>
+  <text x="158" y="170" font-size="12" fill="#1c2430">後脚（支持・推進）</text>
+  <text x="372" y="170" font-size="12" fill="#1c2430">前脚（接地）</text>
+  <line x1="95" y1="222" x2="148" y2="222" stroke="#b08d3c" stroke-width="3" marker-end="url(#aw2)"/>
+  <text x="42" y="208" font-size="12" fill="#7a5c14">推進（前方）</text>
+  <line x1="468" y1="222" x2="414" y2="222" stroke="#8a2f2b" stroke-width="3" marker-end="url(#aw1)"/>
+  <text x="430" y="208" font-size="12" fill="#8a2f2b">制動（後方）</text>
+  <line x1="150" y1="258" x2="410" y2="258" stroke="#5b6572" stroke-width="1.5"/>
+  <line x1="150" y1="252" x2="150" y2="264" stroke="#5b6572" stroke-width="1.5"/>
+  <line x1="410" y1="252" x2="410" y2="264" stroke="#5b6572" stroke-width="1.5"/>
+  <text x="252" y="280" font-size="12" fill="#5b6572">歩幅（ステップ長）</text>
+</svg>
+<figcaption>歩行の模式図。単脚支持では重心が支持脚を支点とする倒立振子のように弧を描き、両脚支持への移行では前脚の接地による制動と後脚の推進が重心速度の向きを切り替える。歩幅が大きいほど、この切り替えで失い、補うエネルギーは増える。</figcaption>
+</figure>
+
+<h2 id="sec-1">概要 — 歩くとは、倒れては受け止めることの繰り返し</h2>
+<p>静かに立っている状態では、<a href="biomechanics-jushin.html">重心の投影点が支持基底面の中にあること</a>が安定の条件でした。歩行ではこの条件が意図的に崩されます。重心は支持脚の上を越えて前方へ倒れ込み、次の脚が接地してそれを受け止め、また次の弧が始まります。つまり歩行は、安定した姿勢の連続ではなく、倒れ込みと受け止めの交代です。武術の移動で「崩れないこと」が求められるのは、静止の安定を保つことではなく、この交代のどこで止まっても、またどこへでも方向を変えられる余裕を残すことだと整理できます。</p>
+<p>歩行を分解すると、局面は大きく三つに分かれます。両脚が接地している両脚支持期、一方の脚だけで身体を支える単脚支持期、そして脚が空中を運ばれる遊脚期です。通常歩行では両脚支持期が歩行周期のおよそ2割を占め、速く歩くほど短くなり、走行では消えて両脚が浮く局面が現れます。歩法の稽古で重心を低く保ち、足裏を地面から離さずに運ぶ摺り足が重視される場合、それは両脚支持に近い状態を長く保ち、支持基底面の空白を作らない選択として説明できます。一方、大きく踏み込む歩法は、倒れ込みの勢いをそのまま技の推進力に使う選択です。どちらが優れているかではなく、安定の余裕と推進の勢いの配分の違いです。</p>
+<h2 id="sec-2">仕組み — 倒立振子、制動と推進、横方向の制御</h2>
+<p>単脚支持期の重心運動は、支持脚を支点とする倒立振子に近似できます。重心は支持脚の上を越える中点付近で高く、遅くなり、両端では低く、速くなります。位置エネルギーと運動エネルギーが交換されるため、この局面だけを見れば筋の仕事は比較的少なくて済みます。ところが、一つの弧から次の弧へ移る両脚支持期では話が変わります。前脚が接地した瞬間、その脚は重心の前方にあり、地面反力の水平成分は後方を向いて重心を制動します。同時に後脚は地面を後方へ押し、その反作用が前方への推進として働きます。重心速度は下向き成分を含む向きから上向き成分を含む向きへ切り替えられ、この切り替えで失われるエネルギーを、後脚の推進や筋の仕事で補う必要があります。</p>
+<p>ここから、歩幅の意味が見えてきます。歩幅が大きいほど、前脚は重心から遠くに接地し、制動のてこは大きくなり、速度の向きの切り替え角も大きくなります。結果として、失うエネルギーと補う仕事は歩幅に対して急激に増えます。逆に歩幅が小さい歩行は切り替えの損失が小さい反面、同じ距離を進むのに歩数が増え、脚を前後に振る回数と、方向転換への応答の細かさが増します。歩幅は「大きいほど速い・小さいほど安全」という単純な物差しではなく、推進の勢い、損失、応答性の配分を決める変数です。</p>
+<p>前後方向だけでなく、横方向の制御も歩法の本体です。単脚支持の間、重心は支持脚の外側へ倒れようとし、次の脚をどこに置くかで横方向の安定が決まります。左右の足の間隔である歩隔が広いほど、横方向の安定の余裕は増えますが、重心を左右へ運ぶ距離が増え、股関節の外転筋群の仕事も増えます。歩隔が狭い歩行は、重心の左右移動が小さく直進性は高まりますが、横からの外乱や急な方向転換では、次の一歩を外側へ置き直す必要が生じやすくなります。構えで足幅を取ることと、移動で足を寄せることの使い分けは、この横方向の余裕の出し入れとして読めます。</p>
+<p>方向転換では、重心の速度ベクトルそのものを回す必要があります。速度の大きさを保ったまま向きだけを変えるにも、進行方向と直交する成分の力積が要ります。その供給源は地面との摩擦であり、支持脚の足裏で横方向の地面反力を作るか、次の一歩を新しい進行方向の外側へ置いて、接地の制動成分を方向転換に使うか、あるいは軸足を中心に身体を回すかで方法が分かれます。歩行研究では、内側の脚で回るスピンターンと、外側の脚を踏み出して回るステップターンが区別されます。スピンターンは支持基底面が狭くなりやすく、ステップターンは一歩分の時間と場所を要します。武術の転身や体捌きでも、回る速さと、回った直後の安定と、次の一手へのつながりの配分が同じ構造で問われます。</p>
+<p>接地の仕方も力学を変えます。踵から接地する通常歩行では、踵の一点で制動が始まり、足裏全体へ圧が移っていきます。前足部から接地する歩き方では、足関節の底屈筋群とアキレス腱の弾性が衝撃の吸収と推進に関与しやすくなります。足裏全体を静かに置く接地では、圧力中心の移動が滑らかになり、音や衝撃の立ち上がりは小さくなります。ただし、どの接地が適するかは速度、床の摩擦、履物、目的によって変わります。滑りやすい床では、水平成分の大きな蹴り出しや急な制動は、<a href="biomechanics-ground-reaction.html">摩擦の上限</a>を超えて滑走につながります。歩法は床条件と切り離して評価できません。</p>
+<h2 id="sec-3">武術動作への適用 — 摺り足・送り足・継ぎ足を読み直す</h2>
+<p>摺り足は、足裏を地面に近い位置で運び、接地と離地の境界を曖昧にする歩法です。力学的に見ると、遊脚の高さが低いため脚を持ち上げる仕事が小さく、両脚支持に近い状態が長く保たれ、途中で止まる・戻る・方向を変える応答がしやすくなります。代償として、地面との摩擦が大きい床では足裏が引っかかり、運ぶ脚の抵抗がそのまま重心の揺れとして伝わる場合があります。また、足裏を擦ること自体が目的化すると、推進の局面で後脚が地面を押す力が弱くなり、前進が重心の倒れ込みだけに依存して、速度の切り替えが遅れることがあります。</p>
+<p>送り足は、前脚を踏み出し、後脚を引き寄せて構えの前後関係を保つ歩法です。同じ脚が常に前に残るため、上半身の向きと間合いが保ちやすく、踏み込んだ直後に次の技へつなげやすい構造です。一方で、後脚の引き寄せが遅れると両脚の間隔が広がったままになり、重心は前脚寄りに固定され、後方への応答や方向転換に一歩余分に要します。継ぎ足は、後脚を前脚に寄せてから前脚を出す歩法で、歩幅を細かく刻み、両脚がそろう瞬間に支持基底面が狭くなる代わりに、刻みの細かさで間合いを調整できます。いずれも、名前の違いではなく、支持基底面の形、重心位置、次の一歩の選択肢の違いとして観察すると、稽古での確認が具体的になります。</p>
+<p>間合いとの関係では、歩法は「届く距離」だけでなく「届くまでの時間」を決めます。大きな一歩は距離を一気に詰めますが、接地までの間は重心が弧の途中であり、方向の変更が効きにくく、接地の制動で勢いの一部が失われます。小さな歩みは到達に歩数が要りますが、各接地のたびに方向と速度を修正できます。相手の出端に合わせる場面では、距離の近さよりも、修正可能な接地の回数が残っていることが意味を持つ場合があります。これは<a href="biomechanics-apa.html">予測的姿勢調節（APA）</a>の議論とも接続します。一歩目の開始では、踏み出す脚を持ち上げる前に圧力中心が後方と踏み出す脚側へ移動します。歩法の出かかりが読まれるかどうかは、脚そのものの動きより前に、この圧の移動が外に現れるかどうかにも関わります。</p>
+<h2 id="sec-4">研究知見 — 査読研究から読めること</h2>
+<p>歩幅とエネルギーの関係を定量した研究として、Donelan、Kram、Kuoの研究が知られています。9名の被験者が歩調を1.8Hzに固定し、歩幅を0.4mから1.1mまで変えて歩いたところ、一歩ごとの移行に伴う機械的仕事率は歩幅の4乗に比例して増え、1Wから38Wの範囲で変化し、代謝率も同じく歩幅の4乗に比例して増えました（<a href="https://spot.colorado.edu/~kram/transitioncosts.pdf">Donelan, Kram &amp; Kuo, 2002, <i>Journal of Experimental Biology</i></a>）。条件を固定した実験室の歩行の数値であり、武術の歩法にそのまま当てはまる定数ではありませんが、「歩幅を広げる代償は直線的ではなく急激に増える」という構造は、大きな踏み込みの使いどころを考える物差しになります。</p>
+<p>歩行開始の準備については、20歳から79歳までの157名を対象に、一歩目に先立つ予測的姿勢調節を調べた研究があります。踏み出す脚への荷重、支持脚の荷重抜き、圧力中心の後方移動と踏み出す脚側への移動という4成分のうち、少なくとも1成分が欠ける試行が全体の23%に見られ、年齢による大きな差は認められませんでした（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5546309/">Lu et al., 2017, <i>Gait &amp; Posture</i></a>）。準備の現れ方には個人内でもばらつきがあり、「正しい一歩目の形」が一つに固定されるわけではないことが分かります。</p>
+<p>横方向のバランスについては、トレッドミル歩行中に横方向の押し引きを与えた研究で、足裏の圧力中心を動かす足関節戦略は約200msの遅れで働くものの移動量は2cm程度までであり、次の一歩の置き場所で応答するステッピング戦略は少なくとも300msを要する代わりに20cm程度の範囲を持ち、重心位置と速度から求まる外挿重心の外側に足を置く形で安定が回復されました（<a href="https://journals.biologists.com/jeb/article-split/213/15/2655/9730/Balance-responses-to-lateral-perturbations-in">Hof, 2010, <i>Journal of Experimental Biology</i></a>）。横からの崩しへの応答が、足裏の圧の移動で済む範囲と、一歩を置き直す必要がある範囲とに分かれること、その境界が重心の位置だけでなく速度で決まることが示されています。</p>
+<p>方向転換については、半径1mの円周を歩く課題で、自由選択速度が直進歩行の1.61±0.22m/sに対して方向転換では0.96±0.12m/sまで低下し、左右方向の地面反力の力積のパターンが直進時と大きく異なったことが報告されています（<a href="https://pubmed.ncbi.nlm.nih.gov:443/16311202/">Orendurff et al., 2006, <i>Gait &amp; Posture</i></a>）。向きを変えること自体が速度の代償を伴い、その代償の払い方が内側の脚と外側の脚で異なるという知見は、転身の速さだけを追う稽古への注意点になります。</p>
+<h2 id="sec-5">稽古での確認 — 検証ドリル</h2>
+<ul>
+<li><strong>歩幅と止まりやすさ</strong> — 同じ距離を、普段の歩幅、半分の歩幅、1.5倍の歩幅で進み、合図で止まるまでの歩数と、止まった姿勢の安定を比べます。歩幅が大きいほど止まるのに要する制動が大きくなることを確認します。滑らない床で、無理のない範囲で行ってください。</li>
+<li><strong>接地の音と圧の移動</strong> — 踵から、前足部から、足裏全体で、の3通りの接地でゆっくり歩き、音の大きさ、脛やふくらはぎの感覚、重心の高さの上下を比べます。静かな接地が、必ずしも推進の強い接地とは限らないことを確認します。</li>
+<li><strong>歩隔と横の応答</strong> — 足幅を狭くした場合と広くした場合で前進し、パートナーに肩を横へ軽く押してもらいます。足裏の圧の移動で戻れる場合と、一歩を置き直す必要がある場合の境界がどう変わるかを観察します。力は弱く、転倒の恐れのない範囲で行ってください。</li>
+<li><strong>二つの方向転換</strong> — 90度の方向転換を、内側の脚を軸に回る方法と、外側の脚を踏み出して回る方法とで行い、所要時間、回った直後の安定、次の一歩の出やすさを比べます。動画で足の置き場所と重心の軌跡を確認すると違いが見えやすくなります。</li>
+<li><strong>一歩目の圧の移動</strong> — 立位から一歩を出す直前に、踏み出す脚の足裏の圧がどう変化するかを感じ取ります。圧が一度増えてから抜けるなら、<a href="biomechanics-apa.html">歩行開始の予測的姿勢調節</a>を体感しています。体重計を両足の下に置ける環境では数値でも確認できます。</li>
+</ul>
+<h2 id="sec-6">経絡の物差しで見ると</h2>
+<p>歩法で繰り返し荷重がかかる足裏と下肢は、伝統理論では足の三陰経・三陽経が通る領域であり、足裏の湧泉は接地の意識の目印として語られてきました。圧力中心が足裏のどこを通るかへの注意と、湧泉を意識して接地するという伝統的な指示は、指している身体の場所の点で近いところにあります。ただし、これは部位と注意の向け方の重なりの指摘であり、特定の歩法が経絡の働きを変えることの証明ではありません。下肢の経穴と脚の通り道については<a href="keiraku-kashi-keiketsu.html">経絡コラム：下肢の経穴と脚の通り道</a>、足裏と地面反力の関係は<a href="biomechanics-ground-reaction.html">地面反力と摩擦</a>で扱っています。</p>
+<h2 id="sec-7">注意・限界</h2>
+<p>本記事の数値は、平地の通常歩行を対象とした実験室研究のものであり、構えた姿勢での移動、武器を持つ条件、相手と接触した状態では条件が変わります。倒立振子モデルは脚を剛体とみなす近似であり、膝や足関節の曲げ伸ばし、体幹の回旋を含む実際の歩法のすべてを説明するものではありません。また、重心を低く保つ歩法は股関節と膝関節のモーメントを増やし、長時間の稽古では下肢への負担として現れます。膝や腰に痛みがある場合は歩幅と重心の高さを調整し、症状が続く場合は専門家の評価を受けてください。</p>
+<div class="note"><p>本記事は一般的な歩行の運動学に基づく解説です。歩法の名称と評価は流派によって異なります。ここでは伝統的な歩法を力学の言葉で読み直す試みとして扱い、特定の流派の教えや効果を示すものではありません。</p></div>
+<h2 class="next-title">次に読む</h2><div class="article-list next-read"><div class="article-card next-card"><a class="card-img" href="biomechanics-striking.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-striking.html">突きの力学</a></h3><p>突きを4局面に分解し、地面反力・連鎖・有効質量・回収がどう合流するかを通しで解説します。</p></div><div class="article-card next-card"><a class="card-img" href="biomechanics-breathing-core.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-breathing-core.html">呼吸・腹圧と体幹</a></h3><p>体幹の筒と腹腔内圧、横隔膜の二重役割（呼吸と姿勢制御）。力の通り道としての体幹と、APAとの接続を扱います。</p></div><div class="article-card next-card"><a class="card-img" href="biomechanics-kicking.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-kicking.html">蹴りの力学</a></h3><p>支持脚の役割、骨盤回旋とピボット、鞭の原理。前蹴りと回し蹴りの違い、連続蹴りの反動管理も扱います。</p></div></div>
+<p><a href="biomechanics.html">バイオメカニクス一覧へ戻る</a></p>
+</div></div>
+</div></main>
+<footer class="site"><div class="wrap">
+<nav><a href="index.html">トップ</a><a href="about.html">団体紹介</a><a href="activities.html">活動</a><a href="biomechanics.html">バイオメカニクス</a><a href="keiraku.html">経絡と武術</a><a href="editorial-policy.html">編集方針</a></nav>
+<p>DMA武術ラボ（DMA）— 武術のバイオメカニクスと経絡をテーマに、武術の身体原理を研究・発信する団体のサイトです。</p>
+<p>© DMA DMA武術ラボ</p>
+</div></footer>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var doc = document.documentElement;
+  var path = location.pathname;
+  var isTop = /(^|\/)index\.html$/.test(path) || /\/$/.test(path);
+
+  /* 読書プログレスバー（トップ以外・全ページ共通JSで制御） */
+  var bar = null;
+  if(!isTop){
+    bar = document.createElement('div');
+    bar.className = 'progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(bar);
+  }
+  var header = document.querySelector('header.site');
+
+  /* パララックス／背景タイポ（PC幅のみ・reduced-motionでは無効） */
+  var pxEls = [], drEls = [];
+  if(!reduce && window.innerWidth > 640){
+    pxEls = Array.prototype.slice.call(document.querySelectorAll('[data-parallax]'));
+    drEls = Array.prototype.slice.call(document.querySelectorAll('[data-drift]'));
+  }
+
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    if(bar){
+      var h = doc.scrollHeight - window.innerHeight;
+      var p = h > 0 ? Math.min(1, y / h) : 0;
+      bar.style.transform = 'scaleX(' + p + ')';
+    }
+    if(header && !reduce) header.classList.toggle('scrolled', y > 40);
+    if(pxEls.length || drEls.length){
+      var vh = window.innerHeight;
+      pxEls.forEach(function(el){
+        var host = el.parentElement;
+        if(!host) return;
+        var r = host.getBoundingClientRect();
+        if(r.bottom < -100 || r.top > vh + 100) return;
+        var max = parseFloat(el.getAttribute('data-parallax')) || 20;
+        var off = (r.top + r.height / 2 - vh / 2) / vh;
+        var ty = Math.max(-max, Math.min(max, -off * max * 2));
+        el.style.translate = '0px ' + ty.toFixed(1) + 'px';
+      });
+      drEls.forEach(function(el){
+        var host = el.parentElement;
+        if(!host) return;
+        var r = host.getBoundingClientRect();
+        if(r.bottom < -100 || r.top > vh + 100) return;
+        var p = (vh - r.top) / vh;
+        var tx = (0.5 - p) * 72;
+        el.style.translate = tx.toFixed(1) + 'px 0px';
+      });
+    }
+    ticking = false;
+  }
+  function requestScroll(){
+    if(!ticking){ ticking = true; window.requestAnimationFrame(onScroll); }
+  }
+  window.addEventListener('scroll', requestScroll, {passive: true});
+  window.addEventListener('resize', requestScroll);
+  onScroll();
+
+  if(reduce) return;
+  doc.classList.add('js');
+
+  /* スクロールリビール（見出し=左から／画像=scale／表・note=fadeのみ／同親内でstagger） */
+  if(!('IntersectionObserver' in window)) return;
+  var targets = document.querySelectorAll('main h2, main .card, main .article-card, main figure, main .note, main .split, main .banner, main table');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold: 0.08, rootMargin: '0px 0px -4% 0px'});
+  var counts = {};
+  targets.forEach(function(el){
+    var kinds = ['reveal'];
+    if(el.tagName === 'H2') kinds.push('reveal-l');
+    else if(el.tagName === 'FIGURE') kinds.push('reveal-img');
+    else if(el.tagName === 'TABLE' || el.classList.contains('note')) kinds.push('reveal-fade');
+    kinds.forEach(function(c){ el.classList.add(c); });
+    var parent = el.parentElement;
+    var key = parent ? (parent.className + '|' + parent.tagName) : 'none';
+    var n = counts[key] || 0;
+    counts[key] = n + 1;
+    el.style.transitionDelay = Math.min(n, 5) * 70 + 'ms';
+    io.observe(el);
+  });
+
+  /* 目次：現在位置のハイライト（H2 を監視し、対応する目次リンクを強調） */
+  var tocLinks = document.querySelectorAll('.toc a[href^="#"], .toc-details a[href^="#"]');
+  if(tocLinks.length && 'IntersectionObserver' in window){
+    var linkMap = {};
+    tocLinks.forEach(function(a){
+      var id = a.getAttribute('href').slice(1);
+      (linkMap[id] = linkMap[id] || []).push(a);
+    });
+    var tio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!e.isIntersecting) return;
+        tocLinks.forEach(function(a){ a.classList.remove('active'); });
+        (linkMap[e.target.id] || []).forEach(function(a){ a.classList.add('active'); });
+      });
+    }, {rootMargin: '-15% 0px -70% 0px'});
+    document.querySelectorAll('main h2[id]').forEach(function(h){ tio.observe(h); });
+  }
+})();
+</script>
+</body>
+</html>
