@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>受けと防御の力学（接触インピーダンス・力の流し方）｜DMA武術ラボ</title>
+<meta name="description" content="受けを接触インピーダンス・力の分解・力積で読み、硬く止める、斜めに流す、退きながら受ける、身体を外すという防御の選択肢を整理。BurdetらやFranklinらのインピーダンス制御研究、反射の潜時の知見と稽古での確認方法も扱います。">
+<link rel="canonical" href="https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-defense.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DMA武術ラボ">
+<meta property="og:title" content="受けと防御の力学（接触インピーダンス・力の流し方）｜DMA武術ラボ">
+<meta property="og:description" content="受けを接触インピーダンス・力の分解・力積で読み、硬く止める、斜めに流す、退きながら受ける、身体を外すという防御の選択肢を整理。BurdetらやFranklinらのインピーダンス制御研究、反射の潜時の知見と稽古での確認方法も扱います。">
+<meta property="og:url" content="https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-defense.html">
+<meta property="og:image" content="https://felis-cattus222.github.io/dma-bujutsu-lab/img/top-biomechanics.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://felis-cattus222.github.io/dma-bujutsu-lab/img/top-biomechanics.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta name="google-site-verification" content="t9t3j8rCoSz4DWg8ylktuEGbVX-RqLjXez0lJ0F6ABY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C2QGNQ0S89"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-C2QGNQ0S89');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "受けと防御の力学（接触インピーダンス・力の流し方）", "description": "受けを接触インピーダンス・力の分解・力積で読み、硬く止める、斜めに流す、退きながら受ける、身体を外すという防御の選択肢を整理。BurdetらやFranklinらのインピーダンス制御研究、反射の潜時の知見と稽古での確認方法も扱います。", "url": "https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-defense.html", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "DMA武術ラボ", "url": "https://felis-cattus222.github.io/dma-bujutsu-lab/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://felis-cattus222.github.io/dma-bujutsu-lab/"}, {"@type": "ListItem", "position": 2, "name": "バイオメカニクス", "item": "https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics.html"}, {"@type": "ListItem", "position": 3, "name": "受けと防御の力学"}]}</script>
+</head>
+<body class="article-page">
+<header class="site"><div class="wrap">
+<a class="logo" href="index.html">DMA武術ラボ<small>武術のバイオメカニクスと経絡</small></a>
+<nav class="main"><a href="index.html">トップ</a><a href="about.html">団体紹介</a><a href="activities.html">活動</a><a href="biomechanics.html" aria-current="page">バイオメカニクス</a><a href="keiraku.html">経絡と武術</a><a href="editorial-policy.html">編集方針</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="index.html">トップ</a> &gt; <a href="biomechanics.html">バイオメカニクス</a> &gt; 受けと防御の力学</p>
+<div class="article-layout"><aside class="toc-aside"><nav class="toc" aria-label="目次"><p class="toc-title">目次</p><ol><li><a href="#sec-1">概要 — 防御は「止める」だけではない</a></li><li><a href="#sec-2">仕組み — 接触インピーダンス、力の分解、力積</a></li><li><a href="#sec-3">武術動作への適用 — 受けの形を変数で読む</a></li><li><a href="#sec-4">研究知見 — 査読研究から読めること</a></li><li><a href="#sec-5">稽古での確認 — 検証ドリル</a></li><li><a href="#sec-6">経絡の物差しで見ると</a></li><li><a href="#sec-7">注意・限界</a></li></ol></nav></aside><div class="article-main"><details class="toc toc-details"><summary>目次</summary><ol><li><a href="#sec-1">概要 — 防御は「止める」だけではない</a></li><li><a href="#sec-2">仕組み — 接触インピーダンス、力の分解、力積</a></li><li><a href="#sec-3">武術動作への適用 — 受けの形を変数で読む</a></li><li><a href="#sec-4">研究知見 — 査読研究から読めること</a></li><li><a href="#sec-5">稽古での確認 — 検証ドリル</a></li><li><a href="#sec-6">経絡の物差しで見ると</a></li><li><a href="#sec-7">注意・限界</a></li></ol></details>
+<h1>受けと防御の力学 — 接触インピーダンスと力の流し方</h1>
+<p class="lead">受けは、相手の力を消し去る技術ではありません。接触した瞬間に生じる力は、どこかへ必ず伝わります。受けの巧拙とは、その力を自分の身体のどこへ、どれだけの時間で、どの方向へ流すかを決めることにあります。硬く受け止める、斜めに流す、接触しながら退く、身体そのものを外す——伝統的な受けの形の違いは、接触の硬さ・角度・時間・身体の配置の違いとして読み直すことができます。</p>
+
+<figure class="diagram">
+<svg viewBox="0 0 560 280" width="100%" style="max-width:560px" role="img" aria-label="正面で受ける場合と斜めに流す場合の力の模式図">
+  <defs><marker id="ad1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#8a2f2b"/></marker>
+  <marker id="ad2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#b08d3c"/></marker></defs>
+  <text x="70" y="34" font-size="14" fill="#1c2430">正面で受ける</text>
+  <line x1="40" y1="130" x2="150" y2="130" stroke="#8a2f2b" stroke-width="3" marker-end="url(#ad1)"/>
+  <text x="42" y="114" font-size="12" fill="#8a2f2b">相手の力</text>
+  <line x1="165" y1="70" x2="165" y2="190" stroke="#1c2430" stroke-width="7" stroke-linecap="round"/>
+  <text x="180" y="124" font-size="12" fill="#1c2430">前腕</text>
+  <line x1="165" y1="160" x2="245" y2="160" stroke="#b08d3c" stroke-width="3" marker-end="url(#ad2)"/>
+  <text x="150" y="184" font-size="12" fill="#7a5c14">身体へ伝わる成分</text>
+  <text x="150" y="202" font-size="12" fill="#7a5c14">が大きい</text>
+  <line x1="280" y1="40" x2="280" y2="240" stroke="#d8d2c4" stroke-width="1.5"/>
+  <text x="350" y="34" font-size="14" fill="#1c2430">斜めに流す</text>
+  <line x1="320" y1="130" x2="425" y2="130" stroke="#8a2f2b" stroke-width="3" marker-end="url(#ad1)"/>
+  <text x="322" y="114" font-size="12" fill="#8a2f2b">相手の力</text>
+  <line x1="430" y1="185" x2="485" y2="75" stroke="#1c2430" stroke-width="7" stroke-linecap="round"/>
+  <text x="492" y="124" font-size="12" fill="#1c2430">前腕</text>
+  <line x1="452" y1="118" x2="520" y2="62" stroke="#b08d3c" stroke-width="3" marker-end="url(#ad2)"/>
+  <text x="392" y="222" font-size="12" fill="#7a5c14">進行方向が変わり、</text>
+  <text x="392" y="240" font-size="12" fill="#7a5c14">身体への成分が小さい</text>
+</svg>
+<figcaption>受けの模式図。左は相手の進行方向と直交する面で受け止める形で、力の多くが受け手の身体へ伝わる。右は接触面に角度をつけ、相手の肢の進行方向そのものを変える形で、同じ接触でも身体へ伝わる成分と、相手の軌道の変化が異なる。実際の受けでは、角度に加えて接触の硬さと時間が結果を左右する。</figcaption>
+</figure>
+
+<h2 id="sec-1">概要 — 防御は「止める」だけではない</h2>
+<p>防御の方法は、力学の観点からは大きく四つに整理できます。第一は、相手の肢の軌道と身体の位置関係そのものを変えることです。体捌きや歩法で標的を外せば、接触自体が起きないか、接触しても浅くなります。第二は、接触面に角度をつけて相手の進行方向を変える、いわゆる流す受けです。第三は、接触しながら接触点を後退させ、力を受ける時間を延ばす受けです。第四は、骨格の配置と筋の働きで接触点を硬くし、相手の肢をその場で止める受けです。実際の稽古ではこの四つが組み合わさりますが、どれを主として使うかで、身体への負担、相手の崩れ方、次の動作へのつながりが変わります。</p>
+<p>この整理が役立つのは、「強い受け」「柔らかい受け」という感覚の言葉を、調整可能な変数に置き換えられるからです。硬さは筋の共収縮と関節の配置で変わります。角度は前腕や手の向きと、相手の軌道に対する身体の向きで変わります。時間は接触点の後退距離と速度で変わります。配置は接触点と重心・支持基底面の位置関係で変わります。受けがうまくいかない場面では、形全体を否定するのではなく、どの変数が合っていないのかを切り分けて確認できます。</p>
+<h2 id="sec-2">仕組み — 接触インピーダンス、力の分解、力積</h2>
+<p>接触の硬さを表す概念が、機械インピーダンスです。インピーダンスは、変位に対する抵抗である剛性、速度に対する抵抗である粘性、そして加速度に対する抵抗である慣性の三つからなります。受け手の前腕が相手の肢に押されたとき、どれだけ押し込まれるかは剛性に、押し込まれる速さへの抵抗は粘性に、動き出しの重さは慣性に関わります。関節まわりで拮抗する筋が同時に働く共収縮は、関節の剛性を高めます。逆に、筋の働きを抑えた腕は外力で容易に変位し、その変位の過程で相手の運動エネルギーの一部を筋の伸張や関節の運動として吸収します。どちらが良いかは一概には決まらず、止める必要がある場面と、流してよい場面とで求められる硬さが異なります。剛性調節の基礎は<a href="biomechanics-stiffness-relaxation.html">剛性調節と脱力</a>で扱っています。</p>
+<p>次に、力の分解です。接触面に働く力は、面に垂直な法線成分と、面に沿う接線成分に分けられます。相手の肢が前腕の面に対して正面から当たれば、力の大部分は法線成分となり、受け手の身体へ押し込む方向に伝わります。接触面に角度がつけば、相手の運動量の一部は面に沿う方向へ向きを変え、身体へ伝わる成分は小さくなります。ここで重要なのは、相手の肢を止めるのに必要な力積と、軌道を少し変えるのに必要な力積とでは大きさが異なることです。運動量の向きをわずかに変えるだけなら、横方向に小さな力積を加えることで足ります。標的から外れるだけの変位が生じれば、防御としては成立します。受けで「力と力をぶつけない」と言われる背景には、この力積の非対称があります。運動量と力積の定義は<a href="biomechanics-momentum-impulse.html">運動量と力積</a>を参照してください。</p>
+<p>時間の要素も同じ力積の式から読めます。力積は力と時間の積であり、同じ運動量変化でも、接触時間が長ければ平均の力は小さくなります。接触点を相手の進行方向へ後退させながら受ける方法は、接触時間を延ばし、力のピークを下げる働きを持ちます。ただし、後退には距離の限界があります。腕の変位や身体の移動で確保できる距離を使い切れば、その先は硬い接触に戻ります。また、後退が速すぎれば接触そのものが失われ、相手の肢は減速しないまま進みます。流す受けと退く受けは、角度と時間の両方でピーク力を下げる方法だと言えます。</p>
+<p>接触点の位置も結果を左右します。接触点が肩や肘の関節軸から遠いほど、同じ力でも関節まわりのモーメントは大きくなります。前腕の遠位で受ければ手首や肘を回そうとする力が増え、近位で受ければ体幹へ直接伝わりやすくなります。肘の角度も同様です。肘が伸び切った配置では、力の方向によっては関節の可動域の端で受け止めることになり、筋による調整の余地が小さくなります。肘に曲げの余地を残した配置では、押し込まれる方向へ関節を動かしながら力を受けることができます。骨の長軸方向に力が通る配置では、筋力に頼らず骨格で支えられますが、その分、衝撃は体幹と支持基底面へ伝わり、<a href="biomechanics-jushin.html">重心と支持基底面</a>の余裕が問われます。受けの形は、腕だけの形ではなく、接触点から足裏までの力の通り道の形です。</p>
+<h2 id="sec-3">武術動作への適用 — 受けの形を変数で読む</h2>
+<p>上げ受け、外受け、内受け、下段払い、手刀受けといった伝統的な受けの形は、接触面の向きと運動方向の組み合わせとして読むことができます。軌道に対して横方向へ前腕を運ぶ受けは、相手の肢に横方向の力積を加えて軌道を変える方法です。身体の回旋を伴う受けでは、前腕の移動に体幹の回転が加わり、接触点の速度と、接触後に相手の肢を運ぶ距離が増えます。一方、正面で止める形の受けは、接触点の剛性を高め、相手の肢の運動量を短い時間で受け止める方法であり、成功すれば相手の肢はその場に残りますが、受け手の前腕と肩、体幹への負担も大きくなります。</p>
+<p>接触のタイミングも変数の一つです。相手の肢が加速の途中にある早い段階で接触すれば、その時点の運動量は小さく、軌道の変更に必要な力積も小さくなります。ただし、早い接触は相手に次の選択肢を残し、接触した腕そのものが掴まれる、押さえられるといった展開も生じます。逆に、相手の肢が伸び切り、運動量が大きい段階での接触は、必要な力積が大きく、流す角度の正確さが問われます。間合いと接触の早さの関係は、防御の形とは別に稽古で確認すべき要素です。</p>
+<p>受けた後の状態も防御の一部です。硬く止めた受けでは、両者の肢が接触したまま残り、そこから掴む、押す、崩すといった次の展開につながります。流した受けでは、相手の肢は標的を外れて進み、受け手の身体の向きと位置関係によっては、相手の側面や背面が開きます。退きながらの受けでは、間合いが広がり、仕切り直しになります。どの受けが適するかは、防御の後に何をしたいかで決まります。受けを単体の形として評価するのではなく、接触前・接触中・接触後の三局面を通して評価することが、力学の整理からも導かれます。</p>
+<h2 id="sec-4">研究知見 — 査読研究から読めること</h2>
+<p>腕の硬さが方向性を持って調整されることは、運動制御研究で繰り返し示されています。Burdetらは、ロボット装置で不安定な力場を作り、被験者がその中で到達運動を学習する過程を調べました。被験者は腕全体を一様に硬くするのではなく、不安定な方向に選択的に剛性を高めることで運動を安定させており、著者らはこれを、インピーダンスの形状を選択的に制御する、エネルギー効率の良い戦略と結論づけています（<a href="https://pubmed.ncbi.nlm.nih.gov/11719805/">Burdet et al., 2001, <i>Nature</i></a>）。受けに置き換えれば、必要な方向にだけ硬さを用意し、それ以外の方向では柔らかさを残すことが、負担を抑えながら安定を得る方法だという示唆になります。</p>
+<p>Franklinらは、不安定な力場の方向を変えた複数の条件で到達運動中の手先の剛性を計測し、剛性は不安定な方向に沿って増加し、直交する方向ではほとんど変化しなかったこと、剛性の楕円の長軸が不安定の方向へ回転したことを報告しています（<a href="https://bicr.atr.jp//~kawato/Ppdf/FranklinJNS2007.pdf">Franklin et al., 2007, <i>Journal of Neuroscience</i></a>）。中枢神経系が手先のインピーダンスを選択的に適応させるという結論は、受け手が相手の力の方向に応じて硬さの配分を変えるという稽古の感覚と、仕組みの水準で対応します。ただし、これらの実験は到達運動や姿勢保持の課題であり、打撃の接触そのものを計測した研究ではありません。数値をそのまま受けの評価に転用することはできません。</p>
+<p>接触後の応答の時間も知られています。上肢への急な外乱に対しては、筋が伸張されてから20〜45ミリ秒で現れる短潜時反射、50〜100ミリ秒で現れる長潜時反射、そして100ミリ秒以降の随意反応という段階が区別されます。短潜時反射は脊髄回路による局所的な応答であり、長潜時反射は肩と肘の力学的相互作用のような多関節の力学を反映した応答を示すことが報告されています（<a href="https://www.frontiersin.org/journals/integrative-neuroscience/articles/10.3389/fnint.2014.00099/full">Kurtzer, 2014, <i>Frontiers in Integrative Neuroscience</i></a>）。接触の瞬間の力のピークは、これらの反射が働く前に、接触前の配置と硬さでほぼ決まります。反射や随意の調整が効くのは、接触が持続する場面や、接触後の立て直しの局面です。受けの成否が接触前の準備で大きく決まるという理解は、<a href="biomechanics-apa.html">予測的姿勢調節（APA）</a>の議論とも接続します。</p>
+<h2 id="sec-5">稽古での確認 — 検証ドリル</h2>
+<ul>
+<li><strong>角度の比較</strong> — パートナーに前腕へゆっくり一定の力で押してもらい、接触面を正面に向けた場合と、30度程度角度をつけた場合とで、身体へ伝わる押し込みの感覚と、相手の手の進む方向の変化を比べます。力は弱く、痛みのない範囲で行ってください。</li>
+<li><strong>硬さの三段階</strong> — 同じ押しに対して、腕の力を抜いた状態、軽く張った状態、強く固めた状態の三通りで受け、押し込まれる距離、肩や体幹への伝わり方、受けた直後に反対の手が動き出せる速さを比べます。硬さが安定と引き換えに次の動作を遅らせる場合があることを確認します。</li>
+<li><strong>退きながらの接触</strong> — 接触点を後方へ運びながら受ける方法と、その場で受ける方法とで、ピークの感覚の違いを比べます。後退できる距離を使い切った瞬間に感覚がどう変わるかも観察します。</li>
+<li><strong>接触点の位置</strong> — 前腕の遠位、手首寄りで受ける場合と、肘寄りで受ける場合とで、肘や肩を回そうとする力の感覚の違いを確認します。肘の角度を変えた場合も同様に比べます。</li>
+<li><strong>動画での軌道確認</strong> — 低速の約束稽古を受けの側面から撮影し、接触の前後で相手の肢の軌道がどれだけ変わったか、自分の重心と足の位置関係がどう変わったかを確認します。形の見た目ではなく、軌道と配置の変化を評価の対象にします。</li>
+</ul>
+<h2 id="sec-6">経絡の物差しで見ると</h2>
+<p>受けで接触面となる前腕は、伝統理論では手の三陰経が内側を、手の三陽経が外側と背側を通る領域です。前腕の内側で受けるか、外側で受けるか、尺側の縁で受けるかという伝統的な区別は、接触面の組織の厚さや骨の位置の違いとも重なります。ただし、これは部位の対応の指摘であり、特定の受け方が経絡の働きを変えることの証明ではありません。上肢の経穴と腕の通り道については<a href="keiraku-joshi-keiketsu.html">経絡コラム：上肢の経穴と腕の通り道</a>で扱っています。</p>
+<h2 id="sec-7">注意・限界</h2>
+<p>本記事の研究知見は、到達運動や外乱応答の実験室課題から得られたものであり、打撃や武器との接触を直接計測したものではありません。実際の接触では、相手の肢の速度、接触面積、衣服や防具の有無、床の摩擦などが結果を変えます。前腕での受けは、繰り返しの衝撃で骨や軟部組織への負担が蓄積する場合があります。痛みや腫れがある場合は稽古を調整し、症状が続く場合は専門家の評価を受けてください。本記事は防御の力学の解説であり、特定の流派の受けの優劣や、実戦での効果を示すものではありません。</p>
+<div class="note"><p>受けの名称と評価は流派によって異なります。ここでは伝統的な受けを、接触の硬さ・角度・時間・配置という力学の変数で読み直す試みとして扱います。</p></div>
+<h2 class="next-title">次に読む</h2><div class="article-list next-read"><div class="article-card next-card"><a class="card-img" href="biomechanics-striking.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-striking.html">突きの力学</a></h3><p>突きを4局面に分解し、地面反力・連鎖・有効質量・回収がどう合流するかを通しで解説します。</p></div><div class="article-card next-card"><a class="card-img" href="biomechanics-walking.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-walking.html">歩法の力学（接地・推進・方向転換）</a></h3><p>一歩は倒立振子として重心が弧を描く運動です。接地の制動、蹴り出しの推進、歩幅と歩隔、方向転換の力学を査読研究から読みます。</p></div><div class="article-card next-card"><a class="card-img" href="biomechanics-kicking.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-kicking.html">蹴りの力学</a></h3><p>支持脚の役割、骨盤回旋とピボット、鞭の原理。前蹴りと回し蹴りの違い、連続蹴りの反動管理も扱います。</p></div></div>
+<p><a href="biomechanics.html">バイオメカニクス一覧へ戻る</a></p>
+</div></div>
+</div></main>
+<footer class="site"><div class="wrap">
+<nav><a href="index.html">トップ</a><a href="about.html">団体紹介</a><a href="activities.html">活動</a><a href="biomechanics.html">バイオメカニクス</a><a href="keiraku.html">経絡と武術</a><a href="editorial-policy.html">編集方針</a></nav>
+<p>DMA武術ラボ（DMA）— 武術のバイオメカニクスと経絡をテーマに、武術の身体原理を研究・発信する団体のサイトです。</p>
+<p>© DMA DMA武術ラボ</p>
+</div></footer>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var doc = document.documentElement;
+  var path = location.pathname;
+  var isTop = /(^|\/)index\.html$/.test(path) || /\/$/.test(path);
+
+  /* 読書プログレスバー（トップ以外・全ページ共通JSで制御） */
+  var bar = null;
+  if(!isTop){
+    bar = document.createElement('div');
+    bar.className = 'progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(bar);
+  }
+  var header = document.querySelector('header.site');
+
+  /* パララックス／背景タイポ（PC幅のみ・reduced-motionでは無効） */
+  var pxEls = [], drEls = [];
+  if(!reduce && window.innerWidth > 640){
+    pxEls = Array.prototype.slice.call(document.querySelectorAll('[data-parallax]'));
+    drEls = Array.prototype.slice.call(document.querySelectorAll('[data-drift]'));
+  }
+
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    if(bar){
+      var h = doc.scrollHeight - window.innerHeight;
+      var p = h > 0 ? Math.min(1, y / h) : 0;
+      bar.style.transform = 'scaleX(' + p + ')';
+    }
+    if(header && !reduce) header.classList.toggle('scrolled', y > 40);
+    if(pxEls.length || drEls.length){
+      var vh = window.innerHeight;
+      pxEls.forEach(function(el){
+        var host = el.parentElement;
+        if(!host) return;
+        var r = host.getBoundingClientRect();
+        if(r.bottom < -100 || r.top > vh + 100) return;
+        var max = parseFloat(el.getAttribute('data-parallax')) || 20;
+        var off = (r.top + r.height / 2 - vh / 2) / vh;
+        var ty = Math.max(-max, Math.min(max, -off * max * 2));
+        el.style.translate = '0px ' + ty.toFixed(1) + 'px';
+      });
+      drEls.forEach(function(el){
+        var host = el.parentElement;
+        if(!host) return;
+        var r = host.getBoundingClientRect();
+        if(r.bottom < -100 || r.top > vh + 100) return;
+        var p = (vh - r.top) / vh;
+        var tx = (0.5 - p) * 72;
+        el.style.translate = tx.toFixed(1) + 'px 0px';
+      });
+    }
+    ticking = false;
+  }
+  function requestScroll(){
+    if(!ticking){ ticking = true; window.requestAnimationFrame(onScroll); }
+  }
+  window.addEventListener('scroll', requestScroll, {passive: true});
+  window.addEventListener('resize', requestScroll);
+  onScroll();
+
+  if(reduce) return;
+  doc.classList.add('js');
+
+  /* スクロールリビール（見出し=左から／画像=scale／表・note=fadeのみ／同親内でstagger） */
+  if(!('IntersectionObserver' in window)) return;
+  var targets = document.querySelectorAll('main h2, main .card, main .article-card, main figure, main .note, main .split, main .banner, main table');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold: 0.08, rootMargin: '0px 0px -4% 0px'});
+  var counts = {};
+  targets.forEach(function(el){
+    var kinds = ['reveal'];
+    if(el.tagName === 'H2') kinds.push('reveal-l');
+    else if(el.tagName === 'FIGURE') kinds.push('reveal-img');
+    else if(el.tagName === 'TABLE' || el.classList.contains('note')) kinds.push('reveal-fade');
+    kinds.forEach(function(c){ el.classList.add(c); });
+    var parent = el.parentElement;
+    var key = parent ? (parent.className + '|' + parent.tagName) : 'none';
+    var n = counts[key] || 0;
+    counts[key] = n + 1;
+    el.style.transitionDelay = Math.min(n, 5) * 70 + 'ms';
+    io.observe(el);
+  });
+
+  /* 目次：現在位置のハイライト（H2 を監視し、対応する目次リンクを強調） */
+  var tocLinks = document.querySelectorAll('.toc a[href^="#"], .toc-details a[href^="#"]');
+  if(tocLinks.length && 'IntersectionObserver' in window){
+    var linkMap = {};
+    tocLinks.forEach(function(a){
+      var id = a.getAttribute('href').slice(1);
+      (linkMap[id] = linkMap[id] || []).push(a);
+    });
+    var tio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!e.isIntersecting) return;
+        tocLinks.forEach(function(a){ a.classList.remove('active'); });
+        (linkMap[e.target.id] || []).forEach(function(a){ a.classList.add('active'); });
+      });
+    }, {rootMargin: '-15% 0px -70% 0px'});
+    document.querySelectorAll('main h2[id]').forEach(function(h){ tio.observe(h); });
+  }
+})();
+</script>
+</body>
+</html>
