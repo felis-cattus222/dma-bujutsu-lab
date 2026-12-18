@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>筋の発火順序と協調（筋電図研究から読む脱力と発勁）｜DMA武術ラボ</title>
+<meta name="description" content="筋電図（EMG）で読む筋の発火順序と協調を解説。電気力学的遅延、主動筋と拮抗筋の三相性パターン、共収縮と熟練の関係、空手の突きの筋電図研究から、脱力と発勁を発火の時間配分として読みます。">
+<link rel="canonical" href="https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-emg.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DMA武術ラボ">
+<meta property="og:title" content="筋の発火順序と協調（筋電図研究から読む脱力と発勁）｜DMA武術ラボ">
+<meta property="og:description" content="筋電図（EMG）で読む筋の発火順序と協調を解説。電気力学的遅延、主動筋と拮抗筋の三相性パターン、共収縮と熟練の関係、空手の突きの筋電図研究から、脱力と発勁を発火の時間配分として読みます。">
+<meta property="og:url" content="https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-emg.html">
+<meta property="og:image" content="https://felis-cattus222.github.io/dma-bujutsu-lab/img/top-biomechanics.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://felis-cattus222.github.io/dma-bujutsu-lab/img/top-biomechanics.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta name="google-site-verification" content="t9t3j8rCoSz4DWg8ylktuEGbVX-RqLjXez0lJ0F6ABY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C2QGNQ0S89"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-C2QGNQ0S89');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "筋の発火順序と協調（筋電図研究から読む脱力と発勁）", "description": "筋電図（EMG）で読む筋の発火順序と協調を解説。電気力学的遅延、主動筋と拮抗筋の三相性パターン、共収縮と熟練の関係、空手の突きの筋電図研究から、脱力と発勁を発火の時間配分として読みます。", "url": "https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-emg.html", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "DMA武術ラボ", "url": "https://felis-cattus222.github.io/dma-bujutsu-lab/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://felis-cattus222.github.io/dma-bujutsu-lab/"}, {"@type": "ListItem", "position": 2, "name": "バイオメカニクス", "item": "https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics.html"}, {"@type": "ListItem", "position": 3, "name": "筋の発火順序と協調"}]}</script>
+</head>
+<body class="article-page">
+<header class="site"><div class="wrap">
+<a class="logo" href="index.html">DMA武術ラボ<small>武術のバイオメカニクスと経絡</small></a>
+<nav class="main"><a href="index.html">トップ</a><a href="about.html">団体紹介</a><a href="activities.html">活動</a><a href="biomechanics.html" aria-current="page">バイオメカニクス</a><a href="keiraku.html">経絡と武術</a><a href="editorial-policy.html">編集方針</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="index.html">トップ</a> &gt; <a href="biomechanics.html">バイオメカニクス</a> &gt; 筋の発火順序と協調</p>
+<div class="article-layout"><aside class="toc-aside"><nav class="toc" aria-label="目次"><p class="toc-title">目次</p><ol><li><a href="#sec-1">概要 — 筋電図は何を測っているのか</a></li><li><a href="#sec-2">仕組み — 発火、遅延、主動筋と拮抗筋の分担</a></li><li><a href="#sec-3">武術動作への適用 — 脱力と発勁を時間配分として読む</a></li><li><a href="#sec-4">研究知見 — 査読研究から読めること</a></li><li><a href="#sec-5">稽古での確認 — 検証ドリル</a></li><li><a href="#sec-6">経絡の物差しで見ると</a></li><li><a href="#sec-7">注意・限界</a></li></ol></nav></aside><div class="article-main"><details class="toc toc-details"><summary>目次</summary><ol><li><a href="#sec-1">概要 — 筋電図は何を測っているのか</a></li><li><a href="#sec-2">仕組み — 発火、遅延、主動筋と拮抗筋の分担</a></li><li><a href="#sec-3">武術動作への適用 — 脱力と発勁を時間配分として読む</a></li><li><a href="#sec-4">研究知見 — 査読研究から読めること</a></li><li><a href="#sec-5">稽古での確認 — 検証ドリル</a></li><li><a href="#sec-6">経絡の物差しで見ると</a></li><li><a href="#sec-7">注意・限界</a></li></ol></details>
+<h1>筋の発火順序と協調 — 筋電図研究から読む脱力と発勁</h1>
+<p class="lead">「力を抜け」「全身で打て」という指導の言葉は、筋の働きの時間配分として読み替えることができます。どの筋がいつ働き始め、いつ止み、拮抗する筋とどれだけ重なって働くか——この順序と重なりを記録するのが筋電図（EMG）です。本記事では、筋電図研究の知見から、脱力と発勁という伝統的な言葉が、発火の順序と協調のどのような状態に対応し得るかを整理します。</p>
+
+<figure class="diagram">
+<svg viewBox="0 0 560 300" width="100%" style="max-width:560px" role="img" aria-label="筋の発火が下肢から前腕へ順に移る模式図">
+  <text x="12" y="82" font-size="12" fill="#5b6572">下肢・骨盤</text>
+  <text x="12" y="132" font-size="12" fill="#7a5c14">体幹</text>
+  <text x="12" y="182" font-size="12" fill="#3d6b5c">上腕</text>
+  <text x="12" y="232" font-size="12" fill="#8a2f2b">前腕</text>
+  <rect x="130" y="60" width="170" height="26" rx="4" fill="#5b6572" opacity="0.75"/>
+  <rect x="195" y="110" width="175" height="26" rx="4" fill="#b08d3c" opacity="0.8"/>
+  <rect x="265" y="160" width="175" height="26" rx="4" fill="#3d6b5c" opacity="0.8"/>
+  <rect x="335" y="210" width="165" height="26" rx="4" fill="#8a2f2b" opacity="0.8"/>
+  <line x1="500" y1="42" x2="500" y2="248" stroke="#1c2430" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="484" y="34" font-size="12" fill="#1c2430">接触</text>
+  <line x1="110" y1="262" x2="525" y2="262" stroke="#1c2430" stroke-width="2"/>
+  <path d="M525 262 l-10 -4 v8 z" fill="#1c2430"/>
+  <text x="455" y="286" font-size="12" fill="#5b6572">時間 →</text>
+  <text x="118" y="286" font-size="12" fill="#5b6572">発火の開始</text>
+</svg>
+<figcaption>筋電図で読む発火順序の模式図（実測値ではなく形の説明）。帯は各部位の筋が活動している時間帯を表す。開始の時刻が下肢・骨盤から体幹、上腕、前腕へ順にずれ、帯同士は重なり合う。重なりは、複数の筋が同時に働く時間があることを意味する。筋の電気的活動が始まってから力として現れるまでには、電気力学的遅延と呼ばれる時間差がある。</figcaption>
+</figure>
+
+<h2 id="sec-1">概要 — 筋電図は何を測っているのか</h2>
+<p>筋電図は、筋線維が活動するときに生じる電気信号を、皮膚の表面に貼った電極などで記録する方法です。信号が現れる時刻からは、その筋がいつ働き始めたかが読み取れます。信号の大きさは筋の活動の強さと関係しますが、電極の位置や皮膚の状態、近くの筋の信号の混入（クロストーク）の影響を受けるため、筋の力をそのまま表す数値ではありません。筋電図が得意とするのは、力の絶対値ではなく、発火の開始と終了の時刻、筋同士の順序、主動筋と拮抗筋の重なりといった、時間の構造を読むことです。</p>
+<p>この時間の構造には、少なくとも三つの読み取り方があります。第一に、全身の筋が近位から遠位へ順に発火するかどうかという、部位間の順序です。第二に、一つの関節を挟む主動筋と拮抗筋が、加速と制動をどう分担するかという、関節内の協調です。第三に、電気信号が現れてから実際の力や動きが現れるまでの時間差です。脱力という言葉は、この三つのどこを指すのかを分けて考えると、計測の言葉に置き換えやすくなります。関節の硬さの配分としての脱力は<a href="biomechanics-stiffness-relaxation.html">剛性調節と脱力</a>で、速度のピークの順序は<a href="biomechanics-sequence.html">近位→遠位シーケンスの定量</a>で扱っています。本記事は、その手前にある筋の発火の順序を対象とします。</p>
+<h2 id="sec-2">仕組み — 発火、遅延、主動筋と拮抗筋の分担</h2>
+<p>筋の電気的活動が始まってから、測定可能な力が現れるまでには時間差があります。これを電気力学的遅延と呼びます。興奮が筋線維に伝わり、収縮の仕組みが働き、腱などの直列弾性要素が引き伸ばされて力が骨格に伝わるまでに、段階を踏むためです。古典的な計測では、上腕の筋における遅延の平均が、伸張性収縮で49.5ミリ秒、等尺性収縮で53.9ミリ秒、短縮性収縮で55.5ミリ秒と報告されています（<a href="https://pubmed.ncbi.nlm.nih.gov/527577/">Cavanagh &amp; Komi, 1979, <i>European Journal of Applied Physiology</i></a>）。条件によって値は変わりますが、発火と力の出現が同時ではないという点は、速い動作を読むうえで欠かせません。突きの全体が数百ミリ秒で終わる動作では、数十ミリ秒の遅延は無視できない割合を占めます。つまり、接触の瞬間に力を間に合わせるには、その筋は接触より前に発火していなければなりません。</p>
+<p>速い一関節運動では、主動筋と拮抗筋の発火に特徴的な型が知られています。主動筋が短く発火して加速し、次に拮抗筋が発火して制動し、最後に主動筋が再び発火して終点での振動を収めるという、三相性のパターンです。母指の弾道的な屈曲運動を調べた研究では、最初の主動筋のバーストと拮抗筋のバーストの持続時間がおおむね50〜90ミリ秒の範囲にあったと報告されています（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1280540/">Hallett, 1979, <i>The Journal of Physiology</i></a>）。これは単一関節の実験課題における知見ですが、「加速する筋」と「止める筋」が時間の上で交代するという分担の考え方は、多関節の打撃動作を読む際にも手がかりになります。拮抗筋の発火は、動作の邪魔としてだけではなく、関節を守り、終点を決め、次の動作へ移るための制動として働きます。</p>
+<p>主動筋と拮抗筋が同時に働く状態を共収縮と呼びます。共収縮は関節の剛性を高め、接触や外力に対する安定をもたらしますが、加速の局面で拮抗筋が強く働けば、主動筋の仕事の一部が打ち消され、速度の獲得には不利になります。したがって協調の良し悪しは、共収縮の有無ではなく、どの局面でどれだけ重なるかという配分で判断されます。加速の局面では拮抗筋の活動が抑えられ、接触や終点の近くで剛性が高まる、という時間配分が、速さと安定の両立に対応します。受けにおける硬さの使い分けは<a href="biomechanics-defense.html">受けと防御の力学</a>でも扱っています。</p>
+<h2 id="sec-3">武術動作への適用 — 脱力と発勁を時間配分として読む</h2>
+<p>脱力という言葉は、すべての筋が緩んだ状態を指すのではありません。構えを保ち、移動し、相手と接触する以上、姿勢を支える筋の活動は常にあります。計測の言葉に置き換えるなら、脱力は「不要な局面での共収縮が少ないこと」と「必要な筋が必要な時刻に発火すること」の組み合わせとして読めます。肩や腕が始動の前から固まっていれば、拮抗筋の活動が加速を妨げるだけでなく、発火の開始そのものが相手に読み取られやすくなります。逆に、接触の瞬間まで剛性が上がらなければ、拳や足の後ろに体幹の質量が結びつかず、接触の反動を受け止める構造が弱くなります。緩める局面と固める局面の切り替えが、脱力の実質であるという読み方です。</p>
+<p>発勁という言葉は、伝統武術において、短い時間に力を発する働きを指して使われてきました。筋電図の物差しで読むなら、これは下肢・体幹の大きな筋群の発火が先行し、上肢・下肢の末端の筋が遅れて発火し、接触の直前に剛性が高まるという、順序と重なりの型に対応し得ます。重要なのは、末端の筋だけが強く働くことではなく、近位の発火が作った速度と運動量に、末端の発火と剛性の上昇が接触の時刻に合わせて重なることです。電気力学的遅延を考えれば、接触の瞬間に間に合う発火は、見た目の接触より前に始まっています。「当たる瞬間に力を入れる」という感覚の言葉は、実際には接触に先行する発火の結果を指している可能性があります。</p>
+<p>この読み方は、指導の言葉を否定するものではありません。感覚の言葉は、実行者が注意を向ける先を指定する働きを持ちます。計測の記述は、その注意の向け方が身体の中で何を変えているかを、別の物差しで確かめる手段です。両者を対応づける際には、対応が推測であることを保ったまま、検証できる形に落とすことが大切です。</p>
+<h2 id="sec-4">研究知見 — 査読研究から読めること</h2>
+<p>空手の突きを筋電図で調べた研究では、発火の順序と競技経験の関係が報告されています。VencesBritoらは、経験のある空手選手18名と空手経験のない19名の直突きを比較し、運動と筋活動が400ミリ秒以内に収まること、筋活動が近位から遠位へ向かう順序を示すこと、上腕の筋の活動の強さが前腕の筋より大きかったことを報告しています。また、空手選手群では上腕の屈曲と内旋、前腕の伸展と回内が、より小さい振幅で実行されていました（<a href="https://pubmed.ncbi.nlm.nih.gov/22005009/">VencesBrito et al., 2011, <i>Journal of Electromyography and Kinesiology</i></a>）。経験者と未経験者で運動と筋活動のパターンが異なること、末端よりも近位の筋の活動が目立つことは、「腕の力で打つ」という素朴な理解とは異なる姿を示しています。</p>
+<p>全身の筋を同時に記録する試みも進んでいます。Csákváriらは、16個の無線表面筋電図センサーを用いて、エリート選手1名の逆突き20本を記録し、前腕の加速度が高かった5本を解析しました。下肢・体幹・上肢の筋の活動開始時刻は、突きの実行を基準として−0.31秒から−0.11秒の範囲に分布していたと報告されています（<a href="https://www.mdpi.com/2075-4663/13/7/218">Csákvári et al., 2025, <i>Sports</i></a>）。対象が1名であるため一般化には限界がありますが、接触に先行して全身の筋が順に発火する過程を、時刻として記録できることが示されています。先に述べた電気力学的遅延と合わせると、接触の瞬間の力は、その数百ミリ秒前から始まる発火の積み重ねの結果であることが読み取れます。</p>
+<p>共収縮と熟練の関係については、打楽器演奏を対象とした研究が参考になります。Beveridgeらは、熟練したドラマー11名とアマチュアドラマー11名の手関節の屈筋と伸筋の活動を記録し、課題やテンポによらず、熟練度が高い参加者ほど共収縮が少なかったこと、共収縮の減少がより均一な演奏と関係していたことを報告しています（<a href="https://www.frontiersin.org/articles/10.3389/fpsyg.2020.01360/pdf">Beveridge et al., 2020, <i>Frontiers in Psychology</i></a>）。ドラム演奏は武術の打撃とは課題が異なりますが、反復する速い動作において、熟練が「拮抗筋との重なりの減少」と結びつくという知見は、脱力を不要な共収縮の減少として読む解釈と方向が一致します。ただし、接触を伴う武術動作では、安定のための剛性が必要な局面があるため、共収縮が少ないほど良いという単純な結論にはなりません。</p>
+<h2 id="sec-5">稽古での確認 — 検証ドリル</h2>
+<ul>
+<li><strong>始動前の固まりの確認</strong> — 構えた状態で、肩・肘・手首のどこに力が入っているかを順に確かめ、姿勢を保つのに必要な分を残して緩められる箇所を探します。緩めた状態と固めた状態で、同じ突きの始動の速さと感覚の違いを比べます。</li>
+<li><strong>加速と制動の分担</strong> — 安全な距離で空突きを行い、伸ばす局面と引き戻す局面の切り替えを観察します。伸ばし切る前に腕全体が固まっていないか、引き戻しが遅れていないかを確認します。関節を伸ばし切る動作の反復は、肘への負担に注意してください。</li>
+<li><strong>接触に合わせた剛性の切り替え</strong> — ミットなど安全な対象に対して、接触の前から固める形と、接触の直前に体幹と腕を結びつける意識の形とを比べます。反動の返り方、接触後の体勢、次の動作への移りやすさを観察します。</li>
+<li><strong>近位先行の確認</strong> — 後脚の蹴り出しと骨盤の回旋から始める形と、腕から始める形とを、同じ目標に対して比べます。到達の感覚と、肩の疲労の現れ方の違いを記録します。動画で骨盤と拳の動き出しの順序を確認すると、感覚との対応が取りやすくなります。</li>
+<li><strong>疲労時の変化の観察</strong> — 稽古の前半と後半で同じ動作を行い、肩が上がる、腕が固まる、引き戻しが遅れるといった変化が現れるかどうかを観察します。疲労と動作の劣化の関係は、今後の記事でも扱う予定のテーマです。</li>
+</ul>
+<h2 id="sec-6">経絡の物差しで見ると</h2>
+<p>伝統理論では、動作の発動は体幹の中心部と結びつけて語られ、四肢の働きはその現れとして位置づけられることが多くあります。下肢・体幹の筋が先行し、末端の筋が遅れて発火するという計測の記述は、この語り方と順序のうえで重なります。ただし、これは順序の対応の指摘であり、特定の経絡の働きが発火の順序を生むことの証明ではありません。体幹の中心部の伝統的な捉え方については<a href="keiraku-tanden.html">経絡コラム：丹田と重心</a>で扱っています。</p>
+<h2 id="sec-7">注意・限界</h2>
+<p>表面筋電図は、皮膚に近い筋の活動を記録する方法であり、深部の筋の活動は直接には捉えられません。信号の大きさは電極の条件に左右されるため、異なる筋や異なる人の間で活動の強さを単純に比較することはできません。本記事で引用した研究も、空手の突き、単一関節の実験課題、打楽器演奏など、それぞれ特定の課題と対象者における知見です。脱力や発勁という伝統的な言葉の意味は流派や指導者によって幅があり、ここで示した対応は一つの読み方です。稽古での自己確認は、発火の時刻を正確に測る方法ではなく、固まりや順序の傾向を感覚と動画で確かめる簡便な方法として位置づけてください。痛みがある場合は稽古を調整し、必要に応じて専門機関に相談してください。</p>
+<div class="note"><p>「力を抜け」という言葉は、筋活動をゼロにすることではありません。不要な局面の共収縮を減らし、必要な筋を必要な時刻に発火させる配分の問題として読むと、感覚の言葉と計測の記述は同じ動作を指し得ます。</p></div>
+<h2 class="next-title">次に読む</h2><div class="article-list next-read"><div class="article-card next-card"><a class="card-img" href="biomechanics-walking.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-walking.html">歩法の力学（接地・推進・方向転換）</a></h3><p>一歩は倒立振子として重心が弧を描く運動です。接地の制動、蹴り出しの推進、歩幅と歩隔、方向転換の力学を査読研究から読みます。</p></div><div class="article-card next-card"><a class="card-img" href="biomechanics-breathing-core.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-breathing-core.html">呼吸・腹圧と体幹</a></h3><p>体幹の筒と腹腔内圧、横隔膜の二重役割（呼吸と姿勢制御）。力の通り道としての体幹と、APAとの接続を扱います。</p></div><div class="article-card next-card"><a class="card-img" href="biomechanics-defense.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-defense.html">受けと防御の力学（接触インピーダンス・力の流し方）</a></h3><p>受けは相手の力を消す技術ではなく、接触の硬さ・角度・時間・身体の配置で力の行き先を決める技術です。接触インピーダンスと力の流し方を査読研究から読みます。</p></div></div>
+<p><a href="biomechanics.html">バイオメカニクス一覧へ戻る</a></p>
+</div></div>
+</div></main>
+<footer class="site"><div class="wrap">
+<nav><a href="index.html">トップ</a><a href="about.html">団体紹介</a><a href="activities.html">活動</a><a href="biomechanics.html">バイオメカニクス</a><a href="keiraku.html">経絡と武術</a><a href="editorial-policy.html">編集方針</a></nav>
+<p>DMA武術ラボ（DMA）— 武術のバイオメカニクスと経絡をテーマに、武術の身体原理を研究・発信する団体のサイトです。</p>
+<p>© DMA DMA武術ラボ</p>
+</div></footer>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var doc = document.documentElement;
+  var path = location.pathname;
+  var isTop = /(^|\/)index\.html$/.test(path) || /\/$/.test(path);
+
+  /* 読書プログレスバー（トップ以外・全ページ共通JSで制御） */
+  var bar = null;
+  if(!isTop){
+    bar = document.createElement('div');
+    bar.className = 'progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(bar);
+  }
+  var header = document.querySelector('header.site');
+
+  /* パララックス／背景タイポ（PC幅のみ・reduced-motionでは無効） */
+  var pxEls = [], drEls = [];
+  if(!reduce && window.innerWidth > 640){
+    pxEls = Array.prototype.slice.call(document.querySelectorAll('[data-parallax]'));
+    drEls = Array.prototype.slice.call(document.querySelectorAll('[data-drift]'));
+  }
+
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    if(bar){
+      var h = doc.scrollHeight - window.innerHeight;
+      var p = h > 0 ? Math.min(1, y / h) : 0;
+      bar.style.transform = 'scaleX(' + p + ')';
+    }
+    if(header && !reduce) header.classList.toggle('scrolled', y > 40);
+    if(pxEls.length || drEls.length){
+      var vh = window.innerHeight;
+      pxEls.forEach(function(el){
+        var host = el.parentElement;
+        if(!host) return;
+        var r = host.getBoundingClientRect();
+        if(r.bottom < -100 || r.top > vh + 100) return;
+        var max = parseFloat(el.getAttribute('data-parallax')) || 20;
+        var off = (r.top + r.height / 2 - vh / 2) / vh;
+        var ty = Math.max(-max, Math.min(max, -off * max * 2));
+        el.style.translate = '0px ' + ty.toFixed(1) + 'px';
+      });
+      drEls.forEach(function(el){
+        var host = el.parentElement;
+        if(!host) return;
+        var r = host.getBoundingClientRect();
+        if(r.bottom < -100 || r.top > vh + 100) return;
+        var p = (vh - r.top) / vh;
+        var tx = (0.5 - p) * 72;
+        el.style.translate = tx.toFixed(1) + 'px 0px';
+      });
+    }
+    ticking = false;
+  }
+  function requestScroll(){
+    if(!ticking){ ticking = true; window.requestAnimationFrame(onScroll); }
+  }
+  window.addEventListener('scroll', requestScroll, {passive: true});
+  window.addEventListener('resize', requestScroll);
+  onScroll();
+
+  if(reduce) return;
+  doc.classList.add('js');
+
+  /* スクロールリビール（見出し=左から／画像=scale／表・note=fadeのみ／同親内でstagger） */
+  if(!('IntersectionObserver' in window)) return;
+  var targets = document.querySelectorAll('main h2, main .card, main .article-card, main figure, main .note, main .split, main .banner, main table');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold: 0.08, rootMargin: '0px 0px -4% 0px'});
+  var counts = {};
+  targets.forEach(function(el){
+    var kinds = ['reveal'];
+    if(el.tagName === 'H2') kinds.push('reveal-l');
+    else if(el.tagName === 'FIGURE') kinds.push('reveal-img');
+    else if(el.tagName === 'TABLE' || el.classList.contains('note')) kinds.push('reveal-fade');
+    kinds.forEach(function(c){ el.classList.add(c); });
+    var parent = el.parentElement;
+    var key = parent ? (parent.className + '|' + parent.tagName) : 'none';
+    var n = counts[key] || 0;
+    counts[key] = n + 1;
+    el.style.transitionDelay = Math.min(n, 5) * 70 + 'ms';
+    io.observe(el);
+  });
+
+  /* 目次：現在位置のハイライト（H2 を監視し、対応する目次リンクを強調） */
+  var tocLinks = document.querySelectorAll('.toc a[href^="#"], .toc-details a[href^="#"]');
+  if(tocLinks.length && 'IntersectionObserver' in window){
+    var linkMap = {};
+    tocLinks.forEach(function(a){
+      var id = a.getAttribute('href').slice(1);
+      (linkMap[id] = linkMap[id] || []).push(a);
+    });
+    var tio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!e.isIntersecting) return;
+        tocLinks.forEach(function(a){ a.classList.remove('active'); });
+        (linkMap[e.target.id] || []).forEach(function(a){ a.classList.add('active'); });
+      });
+    }, {rootMargin: '-15% 0px -70% 0px'});
+    document.querySelectorAll('main h2[id]').forEach(function(h){ tio.observe(h); });
+  }
+})();
+</script>
+</body>
+</html>
