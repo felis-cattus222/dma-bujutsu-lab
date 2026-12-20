@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>反応時間と間合い（視覚・触覚の遅延差）｜DMA武術ラボ</title>
+<meta name="description" content="反応時間と間合いを解説。単純反応と選択反応の違い、感覚による遅延差、選択肢の数とヒックの法則、到達時間の計算、空手競技者の予測に関する査読研究から、間合いが時間の余裕として働く仕組みを読みます。">
+<link rel="canonical" href="https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-reaction.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DMA武術ラボ">
+<meta property="og:title" content="反応時間と間合い（視覚・触覚の遅延差）｜DMA武術ラボ">
+<meta property="og:description" content="反応時間と間合いを解説。単純反応と選択反応の違い、感覚による遅延差、選択肢の数とヒックの法則、到達時間の計算、空手競技者の予測に関する査読研究から、間合いが時間の余裕として働く仕組みを読みます。">
+<meta property="og:url" content="https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-reaction.html">
+<meta property="og:image" content="https://felis-cattus222.github.io/dma-bujutsu-lab/img/top-biomechanics.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://felis-cattus222.github.io/dma-bujutsu-lab/img/top-biomechanics.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta name="google-site-verification" content="t9t3j8rCoSz4DWg8ylktuEGbVX-RqLjXez0lJ0F6ABY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C2QGNQ0S89"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-C2QGNQ0S89');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "反応時間と間合い（視覚・触覚の遅延差）", "description": "反応時間と間合いを解説。単純反応と選択反応の違い、感覚による遅延差、選択肢の数とヒックの法則、到達時間の計算、空手競技者の予測に関する査読研究から、間合いが時間の余裕として働く仕組みを読みます。", "url": "https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-reaction.html", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "DMA武術ラボ", "url": "https://felis-cattus222.github.io/dma-bujutsu-lab/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://felis-cattus222.github.io/dma-bujutsu-lab/"}, {"@type": "ListItem", "position": 2, "name": "バイオメカニクス", "item": "https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics.html"}, {"@type": "ListItem", "position": 3, "name": "反応時間と間合い"}]}</script>
+</head>
+<body class="article-page">
+<header class="site"><div class="wrap">
+<a class="logo" href="index.html">DMA武術ラボ<small>武術のバイオメカニクスと経絡</small></a>
+<nav class="main"><a href="index.html">トップ</a><a href="about.html">団体紹介</a><a href="activities.html">活動</a><a href="biomechanics.html" aria-current="page">バイオメカニクス</a><a href="keiraku.html">経絡と武術</a><a href="editorial-policy.html">編集方針</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="index.html">トップ</a> &gt; <a href="biomechanics.html">バイオメカニクス</a> &gt; 反応時間と間合い</p>
+<div class="article-layout"><aside class="toc-aside"><nav class="toc" aria-label="目次"><p class="toc-title">目次</p><ol><li><a href="#sec-1">概要 — 反応時間に含まれる段階</a></li><li><a href="#sec-2">仕組み — 選択肢の数と、到達までの時間</a></li><li><a href="#sec-3">武術動作への適用 — 間合いは時間の余裕</a></li><li><a href="#sec-4">研究知見 — 熟練者は予測で時間を補う</a></li><li><a href="#sec-5">稽古での確認 — 検証ドリル</a></li><li><a href="#sec-6">経絡の物差しで見ると</a></li><li><a href="#sec-7">注意・限界</a></li></ol></nav></aside><div class="article-main"><details class="toc toc-details"><summary>目次</summary><ol><li><a href="#sec-1">概要 — 反応時間に含まれる段階</a></li><li><a href="#sec-2">仕組み — 選択肢の数と、到達までの時間</a></li><li><a href="#sec-3">武術動作への適用 — 間合いは時間の余裕</a></li><li><a href="#sec-4">研究知見 — 熟練者は予測で時間を補う</a></li><li><a href="#sec-5">稽古での確認 — 検証ドリル</a></li><li><a href="#sec-6">経絡の物差しで見ると</a></li><li><a href="#sec-7">注意・限界</a></li></ol></details>
+<h1>反応時間と間合い — 視覚・触覚の遅延差</h1>
+<p class="lead">相手の突きが見えてから、自分の身体が動き出すまでには、感覚の伝達、刺激の見分け、応答の選択、筋の活動開始という段階があり、各段階で時間がかかります。近距離からの打撃が到達するまでの時間は、この反応の所要時間と同程度か、それより短いことがあります。武術で間合いが重視される理由の一つは、距離がそのまま「判断と動作に使える時間」の余裕になるためです。本記事では、反応時間の内訳と感覚による遅延の違い、選択肢の数が反応を遅らせる仕組み、熟練者が予測で時間の不足を補う知見を整理します。</p>
+
+<figure class="diagram">
+<svg viewBox="0 0 560 300" width="100%" style="max-width:560px" role="img" aria-label="反応時間と到達時間の時間配分の模式図">
+  <text x="150" y="28" font-size="12" fill="#5b6572">0</text>
+  <text x="243" y="28" font-size="12" fill="#5b6572">100</text>
+  <text x="343" y="28" font-size="12" fill="#5b6572">200</text>
+  <text x="443" y="28" font-size="12" fill="#5b6572">300 ms</text>
+  <line x1="150" y1="36" x2="150" y2="248" stroke="#5b6572" stroke-width="1"/>
+  <line x1="250" y1="36" x2="250" y2="248" stroke="#5b6572" stroke-width="1" opacity="0.35"/>
+  <line x1="350" y1="36" x2="350" y2="248" stroke="#5b6572" stroke-width="1" opacity="0.35"/>
+  <line x1="450" y1="36" x2="450" y2="248" stroke="#5b6572" stroke-width="1" opacity="0.35"/>
+  <text x="142" y="66" font-size="13" fill="#1c2430" text-anchor="end">相手の突きの到達</text>
+  <text x="142" y="84" font-size="11" fill="#5b6572" text-anchor="end">（距離と速度からの計算例）</text>
+  <rect x="150" y="52" width="200" height="20" rx="4" fill="#8a2f2b" opacity="0.75"/>
+  <text x="358" y="67" font-size="12" fill="#8a2f2b">約200 ms</text>
+  <text x="142" y="116" font-size="13" fill="#1c2430" text-anchor="end">視覚の単純反応</text>
+  <text x="142" y="134" font-size="11" fill="#5b6572" text-anchor="end">（刺激は1種類、応答も1種類）</text>
+  <rect x="150" y="102" width="220" height="20" rx="4" fill="#3d6b5c" opacity="0.75"/>
+  <text x="378" y="117" font-size="12" fill="#3d6b5c">約220 ms</text>
+  <text x="142" y="166" font-size="13" fill="#1c2430" text-anchor="end">視覚の選択反応</text>
+  <text x="142" y="184" font-size="11" fill="#5b6572" text-anchor="end">（上段か中段かを見分ける）</text>
+  <rect x="150" y="152" width="300" height="20" rx="4" fill="#b08d3c" opacity="0.8"/>
+  <text x="458" y="167" font-size="12" fill="#7a5c14">さらに長い</text>
+  <text x="142" y="216" font-size="13" fill="#1c2430" text-anchor="end">接触後の短潜時応答</text>
+  <text x="142" y="234" font-size="11" fill="#5b6572" text-anchor="end">（筋活動の立ち上がり）</text>
+  <rect x="170" y="202" width="25" height="20" rx="4" fill="#1c2430" opacity="0.8"/>
+  <text x="203" y="217" font-size="12" fill="#1c2430">20〜45 ms</text>
+  <text x="150" y="276" font-size="12" fill="#5b6572">相手の動作の開始を0とした時間配分の模式図（数値は本文の研究・計算例による）</text>
+</svg>
+<figcaption>反応の時間配分の模式図。近距離からの突きは、距離と拳の速度からの単純な計算では約200ミリ秒で到達し得る。一方、視覚刺激への単純反応は約220ミリ秒の報告があり、上段・中段を見分ける選択反応はさらに長くなる。接触後の短潜時応答は筋活動の立ち上がりの潜時であり、動作全体の完了までの時間ではない。見てから判断して動く経路だけでは間に合わない場面があることが、間合いと予測の意味になる。</figcaption>
+</figure>
+
+<h2 id="sec-1">概要 — 反応時間に含まれる段階</h2>
+<p>反応時間は、刺激が提示されてから応答が始まるまでの時間です。刺激が1種類で応答も1種類に決まっている場合を単純反応、複数の刺激を見分けてそれぞれに対応する応答を選ぶ場合を選択反応と呼びます。反応時間には、受容器での変換と神経伝達、中枢での刺激の同定と応答の選択、運動指令の伝達と筋の活動開始までの時間が含まれます。筋の電気的活動が始まってから力が出るまでにも遅延があり、この電気力学的遅延は<a href="biomechanics-emg.html">筋の発火順序と協調</a>で扱いました。</p>
+<p>感覚の種類によって、単純反応の速さは異なります。Barnett-CowanとHarrisは、音・光・触覚・前庭刺激への単純反応時間を測り、音197±13ミリ秒、光220±13ミリ秒、触覚245±14ミリ秒という値を報告しています（<a href="https://pubmed.ncbi.nlm.nih.gov/19352639/">Barnett-Cowan &amp; Harris, 2009, <i>Experimental Brain Research</i></a>）。この実験条件では触覚が光より速いわけではありませんでした。刺激の強さや提示の仕方、応答の方法で値は変わるため、「触覚は常に視覚より速い」とは言えません。接触の利点は、速さそのものよりも、力の方向と変化が連続して入ってくること、相手の動きが自分の身体に直接伝わることにあります。</p>
+<h2 id="sec-2">仕組み — 選択肢の数と、到達までの時間</h2>
+<p>選択反応では、選択肢が増えるほど反応時間は長くなります。Hick（1952）以来の研究では、平均反応時間は選択肢の数の対数に比例して増えることが知られています（ヒックの法則）。選択肢が2つから4つへ、4つから8つへと倍になるごとに、ほぼ一定の時間が加わる形です。この関係は多くの課題で確認されており、近年の研究でも、反応時間が選択肢の数の対数と直線的に関係することが前提として扱われています（<a href="https://onlinelibrary.wiley.com/doi/full/10.1111/j.1551-6709.2011.01221.x">Hawkins et al., 2012, <i>Cognitive Science</i></a>）。相手の攻撃が上段か中段か、突きか蹴りか、左か右かを見分ける必要があるほど、判断の段階で時間が消費されます。逆に、相手の出せる技が限られる状況、自分の応答が一つに絞れている状況では、選択の負担は小さくなります。</p>
+<p>到達までの時間は、距離と速度から見積もることができます。たとえば拳が0.6メートルを平均3メートル毎秒で進めば、到達までは0.2秒、すなわち200ミリ秒です。これは単純化した計算例であり、実際の拳の速度は加速と減速を伴い、相手の踏み込みが加われば到達はさらに早まります。それでも、視覚の単純反応が約220ミリ秒、選択反応はそれ以上という報告と並べると、近距離で「見てから判断して受ける」経路には時間の余裕がほとんどないことが分かります。受けの力学は<a href="biomechanics-defense.html">受けと防御の力学</a>で扱いましたが、その前提として、時間の配分そのものが防御の成否を左右します。</p>
+<p>視覚には、到達までの時間を直接知る手がかりもあります。近づいてくる物体の網膜像は拡大し、その拡大の相対的な速さの逆数が、等速で近づく場合の接触までの時間を表します。Lee（1976）がタウ（τ）と呼んだ光学的な変量です（Lee, 1976, <i>Perception</i>, 5, 437–459）。相手の拳や身体が視野の中で拡大する速さから、人は距離と速度を別々に測らなくても、接触の近さを感じ取ることができます。ただし、拳のように加速・減速する物体や、軌道が曲がる攻撃では、タウが示す時間と実際の到達時間はずれます。</p>
+<p>接触した後の応答は、視覚経由の反応とは別の時間尺度で起こります。筋が急に伸ばされたり、姿勢が乱されたりしたときの短潜時応答は、筋活動の立ち上がりまで20〜45ミリ秒程度と報告されています。ただしこれは筋活動の開始までの潜時であり、身体全体が目標の配置へ移るまでの時間ではありません。接触で相手の圧の変化を感じてから、受けや崩しの動作が完了するまでには、さらに時間が必要です。</p>
+<h2 id="sec-3">武術動作への適用 — 間合いは時間の余裕</h2>
+<p>間合いを時間の言葉で言い直すと、相手の攻撃が到達するまでの時間と、自分の反応と動作に必要な時間との差です。距離が遠いほど到達までの時間が長くなり、選択反応の負担を払っても間に合います。距離が近いほど、見分けてから動く経路は使えなくなり、あらかじめ応答を絞っておく、接触の情報を使う、相手の動作の開始より前に手がかりを読む、といった方法の比重が上がります。伝統武術の用語で言う先の先、対の先、後の先は、相手の動作のどの段階で自分の動作を始めるかという、時間配分の区別として読むことができます。</p>
+<p>自分の側の選択肢を絞ることも、時間の節約になります。構えによって守る範囲を限定し、応答を一つの動きに集約しておけば、刺激の見分けは「来たか、来ていないか」に近づきます。逆に、応答の候補が多いほど、ヒックの法則の分だけ判断が遅れます。型や約束組手で応答を決めて反復する稽古は、選択の段階をあらかじめ済ませておく作業として理解できます。ただし、応答を絞ることは、想定外の攻撃への対応を捨てることと表裏です。</p>
+<p>歩法による距離の調節は、時間の余裕を直接増減させる手段です。一歩退くことは到達までの時間を延ばし、一歩踏み込むことは相手の反応時間を削ります。歩法の力学は<a href="biomechanics-walking.html">歩法の力学</a>、主動作に先行する姿勢の準備は<a href="biomechanics-apa.html">予測的姿勢調節（APA）と出端・先</a>で扱っています。相手の予備動作——重心の移動、肩や腰の動き、呼吸の変化——は、攻撃の開始より前に現れる手がかりであり、これを読むことが次の研究知見の主題です。</p>
+<h2 id="sec-4">研究知見 — 熟練者は予測で時間を補う</h2>
+<p>Moriらは、空手競技者と初心者に、相手の攻撃映像と単純な円形刺激とを用いて単純反応と選択反応を測らせました。単純反応では競技者と初心者に有意な差は見られませんでしたが、攻撃が上段か中段かを見分ける選択反応では競技者が速く、その差は映像刺激でより顕著でした。攻撃開始から7フレーム目で映像を止めて攻撃部位を答えさせる課題でも、競技者の正答率が高く、著者らは競技者の優位が単純な感覚の速さではなく、攻撃の予測の技能にあると結論しています（<a href="https://pubmed.ncbi.nlm.nih.gov/12167300/">Mori, Ohtani &amp; Imanaka, 2002, <i>Human Movement Science</i></a>）。</p>
+<p>対人格闘技全般の予測に関するメタ分析では、27研究・233データセットを統合し、熟練者は非熟練者より反応が速く（標準化平均差−0.91）、正答率も高い（同1.51）ことが報告されています。刺激が実際の場面に近いほど、熟練者の優位は大きくなる傾向も示されています（<a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.961960/full">Frontiers in Psychology, 2022</a>）。実験室の単純な刺激ではなく、相手の身体の動きそのものが手がかりになる場面で、経験の差が現れるという結果です。</p>
+<p>状況の規則性の利用も報告されています。空手の対人場面を模した研究では、4回に1回の割合で同じ攻撃が繰り返される配置にすると、熟練者は5回目の繰り返しの時点でその規則性に気づき、判断の速さと正確さが向上しましたが、初心者にはその変化が見られませんでした（<a href="https://pubmed.ncbi.nlm.nih.gov/26651505/">Journal of Sports Sciences, 2016</a>）。相手の癖や攻撃の偏りを読むことは、選択肢の実質的な数を減らす働きをし、ヒックの法則の負担を軽くします。相手の静止した構えの段階から攻撃を予測できる熟練者の存在も、視覚を遮る時間的遮蔽法を用いた研究で報告されています（<a href="https://pubmed.ncbi.nlm.nih.gov/23437915/">Ergonomics, 2013</a>）。</p>
+<h2 id="sec-5">稽古での確認 — 検証ドリル</h2>
+<ul>
+<li><strong>定規落とし</strong> — 相手に定規を垂直に持ってもらい、落下を見て指で挟みます。落下距離から反応時間の目安が換算できます。視覚の単純反応の自分の値を、複数回の中央値で記録します。</li>
+<li><strong>選択肢の数を変える</strong> — 相手が上段・中段の2種類の合図をランダムに出し、対応する受けを行います。次に左右を加えて4種類に増やし、反応の遅れと誤りの増え方を比べます。選択肢の数が判断に与える負担を体感で確認します。</li>
+<li><strong>距離と到達時間</strong> — 相手の突きを、距離を変えて受けます。どの距離から「見てから受ける」が間に合わなくなるかを、安全な速度と防具・寸止めの条件で確認します。距離が時間の余裕であることを、自分の身体で測ります。</li>
+<li><strong>映像の時間的遮蔽</strong> — 攻撃の映像を、開始直後で止めて攻撃部位を予測します。止める時点を早めるほど正答率がどう下がるか、どの部位の動きが手がかりになっているかを記録します。</li>
+<li><strong>接触での方向の読み取り</strong> — 腕を接触させた状態で目を閉じ、相手が圧の方向を変えたときに、その方向を答えます。視覚を外した条件で、接触の情報がどこまで使えるかを確認します。強い力は使わず、合意のうえで行ってください。</li>
+</ul>
+<h2 id="sec-6">経絡の物差しで見ると</h2>
+<p>伝統理論では、相手との距離や機の捉え方は、気の交流や感応として語られることがあります。反応時間の記述は、その一部が、予備動作の手がかりの読み取り、接触による力の変化の知覚、応答の事前の絞り込みといった、測定可能な過程に対応し得ることを示します。特定の経絡の働きが反応を速くすることの証明ではありません。身体の内側の感覚については<a href="biomechanics-proprioception.html">固有感覚と位置覚</a>で扱っています。</p>
+<h2 id="sec-7">注意・限界</h2>
+<p>反応時間の値は、刺激の強さ、提示方法、応答の方法、被験者の状態によって変わります。本記事の数値は特定の実験条件における報告であり、組手の場面へそのまま当てはめることはできません。到達時間の計算も、等速の仮定に基づく単純化です。予測は時間を補いますが、予測が外れれば応答そのものが誤りになります。相手のフェイントは、予測の手がかりを意図的に偽る技術であり、予測に依存するほどその影響を受けます。反応の速さだけを競う稽古は、正確さとの交換条件を隠してしまうため、誤りの数も合わせて記録することが大切です。</p>
+<div class="note"><p>間合いは距離であると同時に、判断と動作に使える時間の余裕です。見てから見分けて動く経路には限界があり、熟練の差は単純な反応の速さよりも、予備動作と状況の規則性から予測し、応答を絞っておくことに現れます。</p></div>
+<h2 class="next-title">次に読む</h2><div class="article-list next-read"><div class="article-card next-card"><a class="card-img" href="biomechanics-walking.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-walking.html">歩法の力学（接地・推進・方向転換）</a></h3><p>一歩は倒立振子として重心が弧を描く運動です。接地の制動、蹴り出しの推進、歩幅と歩隔、方向転換の力学を査読研究から読みます。</p></div><div class="article-card next-card"><a class="card-img" href="biomechanics-proprioception.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-proprioception.html">固有感覚と位置覚（目を閉じた稽古の意味）</a></h3><p>目で見なくても手足の位置が分かる仕組みを、筋紡錘・腱器官・皮膚と関節の受容器から読みます。目を閉じた稽古で何が確かめられるかも扱います。</p></div><div class="article-card next-card"><a class="card-img" href="biomechanics-defense.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-defense.html">受けと防御の力学（接触インピーダンス・力の流し方）</a></h3><p>受けは相手の力を消す技術ではなく、接触の硬さ・角度・時間・身体の配置で力の行き先を決める技術です。接触インピーダンスと力の流し方を査読研究から読みます。</p></div></div>
+<p><a href="biomechanics.html">バイオメカニクス一覧へ戻る</a></p>
+</div></div>
+</div></main>
+<footer class="site"><div class="wrap">
+<nav><a href="index.html">トップ</a><a href="about.html">団体紹介</a><a href="activities.html">活動</a><a href="biomechanics.html">バイオメカニクス</a><a href="keiraku.html">経絡と武術</a><a href="editorial-policy.html">編集方針</a></nav>
+<p>DMA武術ラボ（DMA）— 武術のバイオメカニクスと経絡をテーマに、武術の身体原理を研究・発信する団体のサイトです。</p>
+<p>© DMA DMA武術ラボ</p>
+</div></footer>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var doc = document.documentElement;
+  var path = location.pathname;
+  var isTop = /(^|\/)index\.html$/.test(path) || /\/$/.test(path);
+
+  /* 読書プログレスバー（トップ以外・全ページ共通JSで制御） */
+  var bar = null;
+  if(!isTop){
+    bar = document.createElement('div');
+    bar.className = 'progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(bar);
+  }
+  var header = document.querySelector('header.site');
+
+  /* パララックス／背景タイポ（PC幅のみ・reduced-motionでは無効） */
+  var pxEls = [], drEls = [];
+  if(!reduce && window.innerWidth > 640){
+    pxEls = Array.prototype.slice.call(document.querySelectorAll('[data-parallax]'));
+    drEls = Array.prototype.slice.call(document.querySelectorAll('[data-drift]'));
+  }
+
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    if(bar){
+      var h = doc.scrollHeight - window.innerHeight;
+      var p = h > 0 ? Math.min(1, y / h) : 0;
+      bar.style.transform = 'scaleX(' + p + ')';
+    }
+    if(header && !reduce) header.classList.toggle('scrolled', y > 40);
+    if(pxEls.length || drEls.length){
+      var vh = window.innerHeight;
+      pxEls.forEach(function(el){
+        var host = el.parentElement;
+        if(!host) return;
+        var r = host.getBoundingClientRect();
+        if(r.bottom < -100 || r.top > vh + 100) return;
+        var max = parseFloat(el.getAttribute('data-parallax')) || 20;
+        var off = (r.top + r.height / 2 - vh / 2) / vh;
+        var ty = Math.max(-max, Math.min(max, -off * max * 2));
+        el.style.translate = '0px ' + ty.toFixed(1) + 'px';
+      });
+      drEls.forEach(function(el){
+        var host = el.parentElement;
+        if(!host) return;
+        var r = host.getBoundingClientRect();
+        if(r.bottom < -100 || r.top > vh + 100) return;
+        var p = (vh - r.top) / vh;
+        var tx = (0.5 - p) * 72;
+        el.style.translate = tx.toFixed(1) + 'px 0px';
+      });
+    }
+    ticking = false;
+  }
+  function requestScroll(){
+    if(!ticking){ ticking = true; window.requestAnimationFrame(onScroll); }
+  }
+  window.addEventListener('scroll', requestScroll, {passive: true});
+  window.addEventListener('resize', requestScroll);
+  onScroll();
+
+  if(reduce) return;
+  doc.classList.add('js');
+
+  /* スクロールリビール（見出し=左から／画像=scale／表・note=fadeのみ／同親内でstagger） */
+  if(!('IntersectionObserver' in window)) return;
+  var targets = document.querySelectorAll('main h2, main .card, main .article-card, main figure, main .note, main .split, main .banner, main table');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold: 0.08, rootMargin: '0px 0px -4% 0px'});
+  var counts = {};
+  targets.forEach(function(el){
+    var kinds = ['reveal'];
+    if(el.tagName === 'H2') kinds.push('reveal-l');
+    else if(el.tagName === 'FIGURE') kinds.push('reveal-img');
+    else if(el.tagName === 'TABLE' || el.classList.contains('note')) kinds.push('reveal-fade');
+    kinds.forEach(function(c){ el.classList.add(c); });
+    var parent = el.parentElement;
+    var key = parent ? (parent.className + '|' + parent.tagName) : 'none';
+    var n = counts[key] || 0;
+    counts[key] = n + 1;
+    el.style.transitionDelay = Math.min(n, 5) * 70 + 'ms';
+    io.observe(el);
+  });
+
+  /* 目次：現在位置のハイライト（H2 を監視し、対応する目次リンクを強調） */
+  var tocLinks = document.querySelectorAll('.toc a[href^="#"], .toc-details a[href^="#"]');
+  if(tocLinks.length && 'IntersectionObserver' in window){
+    var linkMap = {};
+    tocLinks.forEach(function(a){
+      var id = a.getAttribute('href').slice(1);
+      (linkMap[id] = linkMap[id] || []).push(a);
+    });
+    var tio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!e.isIntersecting) return;
+        tocLinks.forEach(function(a){ a.classList.remove('active'); });
+        (linkMap[e.target.id] || []).forEach(function(a){ a.classList.add('active'); });
+      });
+    }, {rootMargin: '-15% 0px -70% 0px'});
+    document.querySelectorAll('main h2[id]').forEach(function(h){ tio.observe(h); });
+  }
+})();
+</script>
+</body>
+</html>
