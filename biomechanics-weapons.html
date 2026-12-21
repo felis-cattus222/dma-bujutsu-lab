@@ -35,7 +35,33 @@
 <div class="article-layout"><aside class="toc-aside"><nav class="toc" aria-label="目次"><p class="toc-title">目次</p><ol><li><a href="#sec-1">概要 — 武器は腕の延長であると同時に、別の物体である</a></li><li><a href="#sec-2">仕組み — 先端速度、慣性モーメント、打撃の中心</a></li><li><a href="#sec-3">武術動作への適用 — 握り、両手、身体との接続</a></li><li><a href="#sec-4">研究知見 — 振る速さは質量より慣性モーメントで決まる</a></li><li><a href="#sec-5">稽古での確認 — 検証ドリル</a></li><li><a href="#sec-6">経絡の物差しで見ると</a></li><li><a href="#sec-7">注意・限界</a></li></ol></nav></aside><div class="article-main"><details class="toc toc-details"><summary>目次</summary><ol><li><a href="#sec-1">概要 — 武器は腕の延長であると同時に、別の物体である</a></li><li><a href="#sec-2">仕組み — 先端速度、慣性モーメント、打撃の中心</a></li><li><a href="#sec-3">武術動作への適用 — 握り、両手、身体との接続</a></li><li><a href="#sec-4">研究知見 — 振る速さは質量より慣性モーメントで決まる</a></li><li><a href="#sec-5">稽古での確認 — 検証ドリル</a></li><li><a href="#sec-6">経絡の物差しで見ると</a></li><li><a href="#sec-7">注意・限界</a></li></ol></details>
 <h1>武器の力学 — 木刀・杖の慣性とてこ</h1>
 <p class="lead">木刀や杖を手にすると、腕の先に長い回転半径と、無視できない慣性が付け加わります。先端は手より速く動く一方で、振り始めには大きなトルクが要り、振り出したものは止めにくく、切り返しにも時間がかかります。武器の扱いは、この「速さの増幅」と「慣性の代償」の交換条件を、握る位置、両手の間隔、身体の回転と歩法で調整する技術として読むことができます。本記事では、慣性モーメントとてこの基本、打撃の中心、握りの位置が変えるもの、そして棒状の道具を振る研究の知見を整理します。</p>
-{svg_weapons}
+
+<figure class="diagram">
+<svg viewBox="0 0 560 300" width="100%" style="max-width:560px" role="img" aria-label="棒状の武器の回転半径と打撃の中心の模式図">
+  <text x="40" y="34" font-size="13" fill="#1c2430">握りを支点として回す場合（均一な棒の模式）</text>
+  <circle cx="80" cy="110" r="7" fill="#1c2430"/>
+  <rect x="80" y="104" width="400" height="12" rx="6" fill="#b08d3c" opacity="0.85"/>
+  <line x1="80" y1="86" x2="80" y2="150" stroke="#1c2430" stroke-width="1.5"/>
+  <text x="80" y="172" font-size="12" fill="#1c2430" text-anchor="middle">握り</text>
+  <text x="80" y="190" font-size="11" fill="#5b6572" text-anchor="middle">支点</text>
+  <circle cx="280" cy="110" r="6" fill="#3d6b5c"/>
+  <line x1="280" y1="86" x2="280" y2="150" stroke="#3d6b5c" stroke-width="1.5"/>
+  <text x="280" y="172" font-size="12" fill="#3d6b5c" text-anchor="middle">重心</text>
+  <text x="280" y="190" font-size="11" fill="#5b6572" text-anchor="middle">長さの1/2</text>
+  <circle cx="347" cy="110" r="6" fill="#8a2f2b"/>
+  <line x1="347" y1="86" x2="347" y2="150" stroke="#8a2f2b" stroke-width="1.5"/>
+  <text x="347" y="172" font-size="12" fill="#8a2f2b" text-anchor="middle">打撃の中心</text>
+  <text x="347" y="190" font-size="11" fill="#5b6572" text-anchor="middle">長さの2/3</text>
+  <text x="480" y="172" font-size="12" fill="#1c2430" text-anchor="middle">先端</text>
+  <path d="M 180 92 A 100 100 0 0 1 196 66" fill="none" stroke="#3d6b5c" stroke-width="2"/>
+  <path d="M 380 92 A 300 300 0 0 1 428 42" fill="none" stroke="#8a2f2b" stroke-width="2"/>
+  <text x="40" y="232" font-size="12" fill="#5b6572">同じ角速度でも、支点から遠い点ほど速く動く（v = ωr）</text>
+  <text x="40" y="254" font-size="12" fill="#5b6572">質量が先端寄りほど慣性モーメントは大きくなり、</text>
+  <text x="40" y="274" font-size="12" fill="#5b6572">振り始め・止め・切り返しに大きなトルクが要る</text>
+</svg>
+<figcaption>棒状の武器の模式図。握りを支点として回すとき、先端の速度は角速度と支点からの距離の積で決まる。均一な棒では重心は長さの2分の1、打撃の中心（衝撃中心）は支点から長さの3分の2の位置にある。実際の木刀や杖は質量分布が均一ではなく、握りも固定された支点ではないため、位置は目安である。</figcaption>
+</figure>
+
 <h2 id="sec-1">概要 — 武器は腕の延長であると同時に、別の物体である</h2>
 <p>素手の突きでは、拳は前腕とほぼ一体に動きます。これに対して木刀や杖は、手で握られてはいても、独自の質量分布をもつ剛体です。身体が与えるのは、握りを通じた力とトルクであり、武器の運動はその力とトルクへの応答として決まります。手が止まっても先端が遅れてついてくる、接触の衝撃が握りに跳ね返る、といった現象は、武器が身体とは別の物体であることの現れです。</p>
 <p>回転の記述には三つの量が中心になります。角速度ωは回転の速さ、慣性モーメントIは回しにくさ、トルクτは回そうとする作用です。関係はτ＝Iα（αは角加速度）で表され、直線運動のF＝maに対応します。慣性モーメントは質量だけでなく、その分布で決まります。I＝Σmr²という定義の通り、同じ質量でも支点から遠い位置にあるほど、距離の2乗で効きます。先端寄りに重い武器と、握り寄りに重い武器では、総質量が同じでも振り心地が大きく異なります。回転の基礎は<a href="biomechanics-angular-momentum.html">角運動量と回転慣性</a>、てこの考え方は<a href="biomechanics-lever-rotation.html">関節・てこと回転</a>で扱っています。</p>
