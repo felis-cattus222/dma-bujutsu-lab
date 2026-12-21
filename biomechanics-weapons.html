@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>武器の力学（木刀・杖の慣性とてこ）｜DMA武術ラボ</title>
+<meta name="description" content="武器の力学を解説。木刀・杖の慣性モーメントと先端速度、打撃の中心と有効質量、握る位置と両手の偶力、棒状の道具を振る速さに関する査読研究から、速さの増幅と慣性の代償の交換条件を読みます。">
+<link rel="canonical" href="https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-weapons.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DMA武術ラボ">
+<meta property="og:title" content="武器の力学（木刀・杖の慣性とてこ）｜DMA武術ラボ">
+<meta property="og:description" content="武器の力学を解説。木刀・杖の慣性モーメントと先端速度、打撃の中心と有効質量、握る位置と両手の偶力、棒状の道具を振る速さに関する査読研究から、速さの増幅と慣性の代償の交換条件を読みます。">
+<meta property="og:url" content="https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-weapons.html">
+<meta property="og:image" content="https://felis-cattus222.github.io/dma-bujutsu-lab/img/top-biomechanics.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://felis-cattus222.github.io/dma-bujutsu-lab/img/top-biomechanics.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta name="google-site-verification" content="t9t3j8rCoSz4DWg8ylktuEGbVX-RqLjXez0lJ0F6ABY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C2QGNQ0S89"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-C2QGNQ0S89');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "武器の力学（木刀・杖の慣性とてこ）", "description": "武器の力学を解説。木刀・杖の慣性モーメントと先端速度、打撃の中心と有効質量、握る位置と両手の偶力、棒状の道具を振る速さに関する査読研究から、速さの増幅と慣性の代償の交換条件を読みます。", "url": "https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-weapons.html", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "DMA武術ラボ", "url": "https://felis-cattus222.github.io/dma-bujutsu-lab/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://felis-cattus222.github.io/dma-bujutsu-lab/"}, {"@type": "ListItem", "position": 2, "name": "バイオメカニクス", "item": "https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics.html"}, {"@type": "ListItem", "position": 3, "name": "武器の力学"}]}</script>
+</head>
+<body class="article-page">
+<header class="site"><div class="wrap">
+<a class="logo" href="index.html">DMA武術ラボ<small>武術のバイオメカニクスと経絡</small></a>
+<nav class="main"><a href="index.html">トップ</a><a href="about.html">団体紹介</a><a href="activities.html">活動</a><a href="biomechanics.html" aria-current="page">バイオメカニクス</a><a href="keiraku.html">経絡と武術</a><a href="editorial-policy.html">編集方針</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="index.html">トップ</a> &gt; <a href="biomechanics.html">バイオメカニクス</a> &gt; 武器の力学</p>
+<div class="article-layout"><aside class="toc-aside"><nav class="toc" aria-label="目次"><p class="toc-title">目次</p><ol><li><a href="#sec-1">概要 — 武器は腕の延長であると同時に、別の物体である</a></li><li><a href="#sec-2">仕組み — 先端速度、慣性モーメント、打撃の中心</a></li><li><a href="#sec-3">武術動作への適用 — 握り、両手、身体との接続</a></li><li><a href="#sec-4">研究知見 — 振る速さは質量より慣性モーメントで決まる</a></li><li><a href="#sec-5">稽古での確認 — 検証ドリル</a></li><li><a href="#sec-6">経絡の物差しで見ると</a></li><li><a href="#sec-7">注意・限界</a></li></ol></nav></aside><div class="article-main"><details class="toc toc-details"><summary>目次</summary><ol><li><a href="#sec-1">概要 — 武器は腕の延長であると同時に、別の物体である</a></li><li><a href="#sec-2">仕組み — 先端速度、慣性モーメント、打撃の中心</a></li><li><a href="#sec-3">武術動作への適用 — 握り、両手、身体との接続</a></li><li><a href="#sec-4">研究知見 — 振る速さは質量より慣性モーメントで決まる</a></li><li><a href="#sec-5">稽古での確認 — 検証ドリル</a></li><li><a href="#sec-6">経絡の物差しで見ると</a></li><li><a href="#sec-7">注意・限界</a></li></ol></details>
+<h1>武器の力学 — 木刀・杖の慣性とてこ</h1>
+<p class="lead">木刀や杖を手にすると、腕の先に長い回転半径と、無視できない慣性が付け加わります。先端は手より速く動く一方で、振り始めには大きなトルクが要り、振り出したものは止めにくく、切り返しにも時間がかかります。武器の扱いは、この「速さの増幅」と「慣性の代償」の交換条件を、握る位置、両手の間隔、身体の回転と歩法で調整する技術として読むことができます。本記事では、慣性モーメントとてこの基本、打撃の中心、握りの位置が変えるもの、そして棒状の道具を振る研究の知見を整理します。</p>
+{svg_weapons}
+<h2 id="sec-1">概要 — 武器は腕の延長であると同時に、別の物体である</h2>
+<p>素手の突きでは、拳は前腕とほぼ一体に動きます。これに対して木刀や杖は、手で握られてはいても、独自の質量分布をもつ剛体です。身体が与えるのは、握りを通じた力とトルクであり、武器の運動はその力とトルクへの応答として決まります。手が止まっても先端が遅れてついてくる、接触の衝撃が握りに跳ね返る、といった現象は、武器が身体とは別の物体であることの現れです。</p>
+<p>回転の記述には三つの量が中心になります。角速度ωは回転の速さ、慣性モーメントIは回しにくさ、トルクτは回そうとする作用です。関係はτ＝Iα（αは角加速度）で表され、直線運動のF＝maに対応します。慣性モーメントは質量だけでなく、その分布で決まります。I＝Σmr²という定義の通り、同じ質量でも支点から遠い位置にあるほど、距離の2乗で効きます。先端寄りに重い武器と、握り寄りに重い武器では、総質量が同じでも振り心地が大きく異なります。回転の基礎は<a href="biomechanics-angular-momentum.html">角運動量と回転慣性</a>、てこの考え方は<a href="biomechanics-lever-rotation.html">関節・てこと回転</a>で扱っています。</p>
+<h2 id="sec-2">仕組み — 先端速度、慣性モーメント、打撃の中心</h2>
+<p>支点から距離rの点の速度はv＝ωrです。角速度が同じなら、先端に近い点ほど速く動きます。たとえば支点から1メートルの先端が角速度10ラジアン毎秒で回れば、先端速度は10メートル毎秒になります。これは計算例ですが、武器が打撃の速さを増幅する仕組みはこの単純な関係にあります。ただし角速度そのものは、慣性モーメントが大きいほど上げにくくなります。長くて先端の重い武器は、半径の利益と慣性の代償を同時に抱えています。</p>
+<p>均一な棒を端で回す場合、慣性モーメントはI＝(1/3)ML²（Mは質量、Lは長さ）です。長さが2倍になれば、質量が同じでも慣性モーメントは4倍になります。実際の木刀は先端に向かって細くなり、杖はほぼ均一に近く、質量分布はそれぞれ異なります。重心の位置を測れば分布の偏りが分かり、握りから重心までの距離dが分かれば、握りまわりの慣性モーメントは平行軸の定理I＝I<sub>重心</sub>＋Md²で見積もることができます。握る位置を重心に近づけるほどdは小さくなり、回し始めと止めは軽くなります。その代わり、先端までの半径も短くなり、届く距離と先端速度の増幅は小さくなります。</p>
+<p>打撃の中心（衝撃中心）は、そこで接触したときに握りの支点に反作用が生じない点です。支点から測った位置はq＝I/(Md)で与えられ、均一な棒を端で握る場合は長さの3分の2の位置になります。打撃の中心より先端側で当たれば握りは一方向へ、重心寄りで当たれば逆方向へ跳ねようとします。接触位置によって手への衝撃の向きと大きさが変わるのはこのためです。ただし実際の握りは固定された支点ではなく、手と腕は弾性をもって動くため、打撃の中心は厳密な一点ではなく、衝撃の小さい範囲として現れます。振動の節（振動の振幅が小さい位置）も接触感に関わりますが、打撃の中心とは別の概念であり、両者は必ずしも一致しません。</p>
+<p>接触の瞬間に相手へ渡せる運動量は、有効質量の考え方で読むことができます。支点から距離rの点で接触する場合、その点における有効質量はI/r²と表されます。均一な棒の先端（r＝L）ではI/r²＝M/3となり、先端の一点に棒全体の質量が乗るわけではありません。先端は速いが有効質量は小さく、重心寄りは遅いが有効質量は大きくなります。どこで当てるかは、速度と有効質量の交換条件の選択です。運動量と有効質量の一般論は<a href="biomechanics-momentum-impulse.html">運動量と力積</a>で扱っています。</p>
+<h2 id="sec-3">武術動作への適用 — 握り、両手、身体との接続</h2>
+<p>両手で握る場合、二つの手は偶力（向きの逆な一対の力）を作ることができます。両手の間隔をs、互いに逆向きに加える力をFとすれば、トルクはτ＝F×sです。間隔が広いほど、同じ力で大きなトルクが得られ、振り始めと止めの制御がしやすくなります。逆に両手を寄せれば、トルクの腕は短くなりますが、握りまわりの慣性モーメントの実効的な負担や、片手に移る際の自由度は変わります。手の間隔は、力の大きさではなく、トルクへの変換効率の調整として理解できます。</p>
+<p>杖のように両端を使う道具では、握る位置をずらすことで、前に出ている部分の長さと慣性をその都度変えることができます。長く出せば届く距離と先端速度は増えますが、回し始めと引き戻しは重くなります。短く持てば扱いは軽くなりますが、間合いは詰まります。突く動作では、武器の長軸方向へ力を加えるため、回転の慣性よりも、軸の向きの正確さと、身体の前進との接続が中心になります。振る動作と突く動作では、同じ道具でも支配的な力学が異なります。</p>
+<p>武器の運動は腕だけで作られるものではありません。踏み込みによる身体の前進は、握りの位置そのものを前に運び、先端速度に並進の成分を加えます。骨盤と体幹の回転は、肩と腕を介して握りにトルクを伝えます。近位から遠位へ速度のピークが移る連鎖は<a href="biomechanics-sequence.html">近位→遠位シーケンスの定量</a>で扱いましたが、武器はその連鎖の最後に、さらに一つの回転体を付け加えた形になります。振り出した武器の角運動量は、止める・切り返す際に逆向きのトルクの力積で打ち消す必要があります。大きな振りほど、次への移行に時間と姿勢の立て直しが要ります。受けの場面では、相手の武器の接触位置が自分の握りへの衝撃を決めるため、接触点を自分の打撃の中心に近づける配置にも意味があります。受けの一般論は<a href="biomechanics-defense.html">受けと防御の力学</a>にまとめています。</p>
+<h2 id="sec-4">研究知見 — 振る速さは質量より慣性モーメントで決まる</h2>
+<p>棒状の道具を振る速さについては、スポーツ工学の研究が蓄積しています。CrossとBowerは、質量と慣性モーメントの異なる6本の棒を4名に全力で振らせ、振る速さVが慣性モーメントI<sub>o</sub>の増加とともにV＝C/I<sub>o</sub><sup>n</sup>（nは約0.27）という関係で低下することを報告しました。注目すべき点として、慣性モーメントを一定に保てば、質量を増やしても振る速さはほぼ変わりませんでした（<a href="https://www.physics.usyd.edu.au/~cross/PUBLICATIONS/SwingSpeedvsSW.pdf">Cross &amp; Bower, 2006, <i>Journal of Sports Sciences</i></a>）。振り心地を決めるのは総質量よりも、握りまわりの慣性モーメントであることを示す結果です。被験者は4名と少なく、棒の振り方も単純化されていますが、ソフトボールバットやゴルフクラブでも近い指数が報告されていると著者らは述べています。</p>
+<p>野球のバットの比較研究でも、打撃の瞬間のバットの回転軸はグリップの近くにあり、回転速度はグリップまわりの慣性モーメントが大きいほど低下することが示されています（<a href="https://link.springer.com/article/10.1007/s12283-011-0065-4">Nathan et al., 2011, <i>Sports Engineering</i></a>）。打撃の中心と振動の節の関係を調べた研究では、通常の握りでは打撃の中心はバットの先端から6〜8インチ、振動の節は5〜7インチの範囲にあり、両者は近くにあるものの同一ではないことが報告されています（<a href="https://www.uml.edu/docs/Vedula_Sherwood_ISEA2004_tcm18-60877.pdf">Vedula &amp; Sherwood, 2004</a>）。バットと木刀では形状も用途も異なるため数値をそのまま移すことはできませんが、接触位置によって握りへの衝撃が変わるという構造は共通します。</p>
+<p>剣道の面打ちを調べた研究では、大学剣道部員20名を対象に、競技水準が高い者ほど打撃時間が短い傾向があり、振り上げ局面では左足の蹴り出しと身体の前進、竹刀の振り上げ範囲と速度が、振り下ろし局面では竹刀の速度と左肩の屈曲が、時間短縮に関わる要因として挙げられています（<a href="https://www.jstage.jst.go.jp/article/ijshs/advpub/0/advpub_201611/_article">Murase et al., 2017, <i>International Journal of Sport and Health Science</i></a>）。武器の先端速度は腕の操作だけで決まるのではなく、下肢の地面反力と身体の前進が一体になっていることが、測定からも裏付けられます。</p>
+<h2 id="sec-5">稽古での確認 — 検証ドリル</h2>
+<ul>
+<li><strong>重心の位置を測る</strong> — 木刀や杖を指の上に横に乗せ、釣り合う位置に印を付けます。握りから重心までの距離を記録し、握る位置を変えたときの振り心地の変化と対応させます。</li>
+<li><strong>握る位置と振る時間</strong> — 同じ振り幅の素振りを、握りを端に寄せた場合と重心寄りにずらした場合で、動画のコマ数で比べます。先端の届く距離と、振り始め・止めの軽さがどう交換されるかを確認します。</li>
+<li><strong>両手の間隔</strong> — 両手の間隔を広げた場合と寄せた場合で、同じ位置で振りを止める練習を行い、止めやすさと肩・前腕の負担感を比べます。偶力のトルクの違いを体感で確認します。</li>
+<li><strong>接触位置と握りの衝撃</strong> — 安全な材質の的に対して、軽い力で、先端寄り・中ほど・重心寄りの位置で接触させ、握りに伝わる跳ねの向きと大きさの違いを確かめます。強い打撃は行わず、相手の身体には向けないでください。</li>
+<li><strong>切り返しの時間</strong> — 大きな振りと小さな振りから、逆向きの振りへ移るまでの時間を動画で測ります。角運動量が大きいほど打ち消しに時間が要ることを、自分の動作で確認します。</li>
+</ul>
+<h2 id="sec-6">経絡の物差しで見ると</h2>
+<p>伝統理論では、手の三陰経・三陽経が腕を通って指先に至り、握る動作や腕の回旋と結び付けて語られます。武器を握る手の力の配分、腕の内側と外側の張りの切り替えは、こうしたラインの言葉で記述されることがあります。慣性モーメントや打撃の中心の記述は、道具の側の条件を定量化するものであり、特定の経絡の働きの証明ではありません。身体の側の感覚については<a href="biomechanics-proprioception.html">固有感覚と位置覚</a>、力の伝わる連鎖については<a href="biomechanics-kinematic-chain.html">運動連鎖と地面反力</a>で扱っています。</p>
+<h2 id="sec-7">注意・限界</h2>
+<p>本記事のモデルは、武器を剛体とし、握りを支点として単純化しています。実際の木刀や杖はわずかにたわみ、手と腕は弾性をもち、支点の位置自体が動作の中で移動します。打撃の中心や有効質量の数値は、条件を定めた近似として読んでください。引用した研究は、棒・バット・竹刀という異なる道具と課題のものであり、武術の武器操作へそのまま当てはめることはできません。重い武器や長い武器での稽古は、肩・肘・手首への負担を増やします。痛みがある場合は中止し、道具の重さと振りの大きさを段階的に調整してください。武器の稽古は、周囲の安全を確認し、指導者の管理のもとで行うことが前提です。</p>
+<div class="note"><p>武器は先端速度を増幅するてこであると同時に、振り始めと止めに代償を払う慣性体です。握る位置、両手の間隔、接触する位置を選ぶことは、速度・有効質量・制御しやすさの交換条件を選ぶことであり、身体の前進と回転がその土台になります。</p></div>
+<h2 class="next-title">次に読む</h2><div class="article-list next-read"><div class="article-card next-card"><a class="card-img" href="biomechanics-striking.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-striking.html">突きの力学</a></h3><p>突きを4局面に分解し、地面反力・連鎖・有効質量・回収がどう合流するかを通しで解説します。</p></div><div class="article-card next-card"><a class="card-img" href="biomechanics-sequence.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-sequence.html">近位→遠位シーケンスの定量（突き・蹴りの査読研究から）</a></h3><p>骨盤・体幹・上腕・前腕と、中心に近い部位から末端へ順に速度のピークが移る近位→遠位シーケンスを、突きと蹴りの査読研究の数値から読みます。</p></div><div class="article-card next-card"><a class="card-img" href="biomechanics-kicking.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-kicking.html">蹴りの力学</a></h3><p>支持脚の役割、骨盤回旋とピボット、鞭の原理。前蹴りと回し蹴りの違い、連続蹴りの反動管理も扱います。</p></div></div>
+<p><a href="biomechanics.html">バイオメカニクス一覧へ戻る</a></p>
+</div></div>
+</div></main>
+<footer class="site"><div class="wrap">
+<nav><a href="index.html">トップ</a><a href="about.html">団体紹介</a><a href="activities.html">活動</a><a href="biomechanics.html">バイオメカニクス</a><a href="keiraku.html">経絡と武術</a><a href="editorial-policy.html">編集方針</a></nav>
+<p>DMA武術ラボ（DMA）— 武術のバイオメカニクスと経絡をテーマに、武術の身体原理を研究・発信する団体のサイトです。</p>
+<p>© DMA DMA武術ラボ</p>
+</div></footer>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var doc = document.documentElement;
+  var path = location.pathname;
+  var isTop = /(^|\/)index\.html$/.test(path) || /\/$/.test(path);
+
+  /* 読書プログレスバー（トップ以外・全ページ共通JSで制御） */
+  var bar = null;
+  if(!isTop){
+    bar = document.createElement('div');
+    bar.className = 'progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(bar);
+  }
+  var header = document.querySelector('header.site');
+
+  /* パララックス／背景タイポ（PC幅のみ・reduced-motionでは無効） */
+  var pxEls = [], drEls = [];
+  if(!reduce && window.innerWidth > 640){
+    pxEls = Array.prototype.slice.call(document.querySelectorAll('[data-parallax]'));
+    drEls = Array.prototype.slice.call(document.querySelectorAll('[data-drift]'));
+  }
+
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    if(bar){
+      var h = doc.scrollHeight - window.innerHeight;
+      var p = h > 0 ? Math.min(1, y / h) : 0;
+      bar.style.transform = 'scaleX(' + p + ')';
+    }
+    if(header && !reduce) header.classList.toggle('scrolled', y > 40);
+    if(pxEls.length || drEls.length){
+      var vh = window.innerHeight;
+      pxEls.forEach(function(el){
+        var host = el.parentElement;
+        if(!host) return;
+        var r = host.getBoundingClientRect();
+        if(r.bottom < -100 || r.top > vh + 100) return;
+        var max = parseFloat(el.getAttribute('data-parallax')) || 20;
+        var off = (r.top + r.height / 2 - vh / 2) / vh;
+        var ty = Math.max(-max, Math.min(max, -off * max * 2));
+        el.style.translate = '0px ' + ty.toFixed(1) + 'px';
+      });
+      drEls.forEach(function(el){
+        var host = el.parentElement;
+        if(!host) return;
+        var r = host.getBoundingClientRect();
+        if(r.bottom < -100 || r.top > vh + 100) return;
+        var p = (vh - r.top) / vh;
+        var tx = (0.5 - p) * 72;
+        el.style.translate = tx.toFixed(1) + 'px 0px';
+      });
+    }
+    ticking = false;
+  }
+  function requestScroll(){
+    if(!ticking){ ticking = true; window.requestAnimationFrame(onScroll); }
+  }
+  window.addEventListener('scroll', requestScroll, {passive: true});
+  window.addEventListener('resize', requestScroll);
+  onScroll();
+
+  if(reduce) return;
+  doc.classList.add('js');
+
+  /* スクロールリビール（見出し=左から／画像=scale／表・note=fadeのみ／同親内でstagger） */
+  if(!('IntersectionObserver' in window)) return;
+  var targets = document.querySelectorAll('main h2, main .card, main .article-card, main figure, main .note, main .split, main .banner, main table');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold: 0.08, rootMargin: '0px 0px -4% 0px'});
+  var counts = {};
+  targets.forEach(function(el){
+    var kinds = ['reveal'];
+    if(el.tagName === 'H2') kinds.push('reveal-l');
+    else if(el.tagName === 'FIGURE') kinds.push('reveal-img');
+    else if(el.tagName === 'TABLE' || el.classList.contains('note')) kinds.push('reveal-fade');
+    kinds.forEach(function(c){ el.classList.add(c); });
+    var parent = el.parentElement;
+    var key = parent ? (parent.className + '|' + parent.tagName) : 'none';
+    var n = counts[key] || 0;
+    counts[key] = n + 1;
+    el.style.transitionDelay = Math.min(n, 5) * 70 + 'ms';
+    io.observe(el);
+  });
+
+  /* 目次：現在位置のハイライト（H2 を監視し、対応する目次リンクを強調） */
+  var tocLinks = document.querySelectorAll('.toc a[href^="#"], .toc-details a[href^="#"]');
+  if(tocLinks.length && 'IntersectionObserver' in window){
+    var linkMap = {};
+    tocLinks.forEach(function(a){
+      var id = a.getAttribute('href').slice(1);
+      (linkMap[id] = linkMap[id] || []).push(a);
+    });
+    var tio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!e.isIntersecting) return;
+        tocLinks.forEach(function(a){ a.classList.remove('active'); });
+        (linkMap[e.target.id] || []).forEach(function(a){ a.classList.add('active'); });
+      });
+    }, {rootMargin: '-15% 0px -70% 0px'});
+    document.querySelectorAll('main h2[id]').forEach(function(h){ tio.observe(h); });
+  }
+})();
+</script>
+</body>
+</html>
