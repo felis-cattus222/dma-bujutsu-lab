@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>組み合いと力の伝達（押し合い・崩しの接触力学）｜DMA武術ラボ</title>
+<meta name="description" content="組み合いと力の伝達を解説。押し合い・引き合いにおける作用反作用と足裏の摩擦の上限、接触点の高さとモーメント、重心と支持基底面による崩しの条件、柔道の崩しと推手の地面反力に関する査読研究から、接触力学の仕組みを読みます。">
+<link rel="canonical" href="https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-grappling.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DMA武術ラボ">
+<meta property="og:title" content="組み合いと力の伝達（押し合い・崩しの接触力学）｜DMA武術ラボ">
+<meta property="og:description" content="組み合いと力の伝達を解説。押し合い・引き合いにおける作用反作用と足裏の摩擦の上限、接触点の高さとモーメント、重心と支持基底面による崩しの条件、柔道の崩しと推手の地面反力に関する査読研究から、接触力学の仕組みを読みます。">
+<meta property="og:url" content="https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-grappling.html">
+<meta property="og:image" content="https://felis-cattus222.github.io/dma-bujutsu-lab/img/top-biomechanics.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://felis-cattus222.github.io/dma-bujutsu-lab/img/top-biomechanics.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta name="google-site-verification" content="t9t3j8rCoSz4DWg8ylktuEGbVX-RqLjXez0lJ0F6ABY">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-C2QGNQ0S89"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-C2QGNQ0S89');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "組み合いと力の伝達（押し合い・崩しの接触力学）", "description": "組み合いと力の伝達を解説。押し合い・引き合いにおける作用反作用と足裏の摩擦の上限、接触点の高さとモーメント、重心と支持基底面による崩しの条件、柔道の崩しと推手の地面反力に関する査読研究から、接触力学の仕組みを読みます。", "url": "https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics-grappling.html", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "DMA武術ラボ", "url": "https://felis-cattus222.github.io/dma-bujutsu-lab/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://felis-cattus222.github.io/dma-bujutsu-lab/"}, {"@type": "ListItem", "position": 2, "name": "バイオメカニクス", "item": "https://felis-cattus222.github.io/dma-bujutsu-lab/biomechanics.html"}, {"@type": "ListItem", "position": 3, "name": "組み合いと力の伝達"}]}</script>
+</head>
+<body class="article-page">
+<header class="site"><div class="wrap">
+<a class="logo" href="index.html">DMA武術ラボ<small>武術のバイオメカニクスと経絡</small></a>
+<nav class="main"><a href="index.html">トップ</a><a href="about.html">団体紹介</a><a href="activities.html">活動</a><a href="biomechanics.html" aria-current="page">バイオメカニクス</a><a href="keiraku.html">経絡と武術</a><a href="editorial-policy.html">編集方針</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="index.html">トップ</a> &gt; <a href="biomechanics.html">バイオメカニクス</a> &gt; 組み合いと力の伝達</p>
+<div class="article-layout"><aside class="toc-aside"><nav class="toc" aria-label="目次"><p class="toc-title">目次</p><ol><li><a href="#sec-1">概要 — 接触は力の通り道を一本に絞る</a></li><li><a href="#sec-2">仕組み — 摩擦の上限、モーメント、支持基底面</a></li><li><a href="#sec-3">武術動作への適用 — 押し合い、引き合い、接触点の移動</a></li><li><a href="#sec-4">研究知見 — 崩しと推手の測定から</a></li><li><a href="#sec-5">稽古での確認 — 検証ドリル</a></li><li><a href="#sec-6">経絡の物差しで見ると</a></li><li><a href="#sec-7">注意・限界</a></li></ol></nav></aside><div class="article-main"><details class="toc toc-details"><summary>目次</summary><ol><li><a href="#sec-1">概要 — 接触は力の通り道を一本に絞る</a></li><li><a href="#sec-2">仕組み — 摩擦の上限、モーメント、支持基底面</a></li><li><a href="#sec-3">武術動作への適用 — 押し合い、引き合い、接触点の移動</a></li><li><a href="#sec-4">研究知見 — 崩しと推手の測定から</a></li><li><a href="#sec-5">稽古での確認 — 検証ドリル</a></li><li><a href="#sec-6">経絡の物差しで見ると</a></li><li><a href="#sec-7">注意・限界</a></li></ol></details>
+<h1>組み合いと力の伝達 — 押し合い・崩しの接触力学</h1>
+<p class="lead">組み合いは、二人が触れた瞬間に、接触点と二組の足裏と地面を結ぶ一つの力の回路が生まれる状態です。押し合いで相手が下がるかどうかは、腕の力の大きさだけでは決まりません。接触点に加わる力の向きと高さ、重心の投影点が支持基底面のどこにあるか、足裏の摩擦がどこまで水平力を支えられるか、そして相手が次にどこへ足を置けるかで決まります。本記事では、作用反作用と摩擦の上限、崩しの条件、接触点の配置が変えるモーメント、引き合いと押し合いの違いを、接触力学の言葉で整理します。</p>
+
+<figure class="diagram">
+<svg viewBox="0 0 560 310" width="100%" style="max-width:560px" role="img" aria-label="押し合いの力の伝達の模式図">
+  <line x1="40" y1="252" x2="520" y2="252" stroke="#1c2430" stroke-width="2"/>
+  <text x="40" y="36" font-size="13" fill="#1c2430">押し合いは、接触点と両足裏を結ぶ力の回路である</text>
+  <circle cx="188" cy="78" r="11" fill="none" stroke="#1c2430" stroke-width="2"/>
+  <line x1="192" y1="90" x2="205" y2="158" stroke="#1c2430" stroke-width="2.5"/>
+  <line x1="205" y1="158" x2="150" y2="250" stroke="#1c2430" stroke-width="2.5"/>
+  <line x1="205" y1="158" x2="238" y2="250" stroke="#1c2430" stroke-width="2.5"/>
+  <line x1="196" y1="108" x2="278" y2="122" stroke="#1c2430" stroke-width="2.5"/>
+  <circle cx="372" cy="78" r="11" fill="none" stroke="#1c2430" stroke-width="2"/>
+  <line x1="368" y1="90" x2="355" y2="158" stroke="#1c2430" stroke-width="2.5"/>
+  <line x1="355" y1="158" x2="410" y2="250" stroke="#1c2430" stroke-width="2.5"/>
+  <line x1="355" y1="158" x2="322" y2="250" stroke="#1c2430" stroke-width="2.5"/>
+  <line x1="364" y1="108" x2="282" y2="122" stroke="#1c2430" stroke-width="2.5"/>
+  <circle cx="280" cy="122" r="6" fill="#8a2f2b"/>
+  <text x="280" y="104" font-size="12" fill="#8a2f2b" text-anchor="middle">接触点</text>
+  <line x1="292" y1="122" x2="338" y2="122" stroke="#8a2f2b" stroke-width="2.5"/>
+  <path d="M 338 122 l -10 -5 v 10 z" fill="#8a2f2b"/>
+  <line x1="268" y1="140" x2="222" y2="140" stroke="#8a2f2b" stroke-width="2.5"/>
+  <path d="M 222 140 l 10 -5 v 10 z" fill="#8a2f2b"/>
+  <text x="280" y="168" font-size="11" fill="#5b6572" text-anchor="middle">作用と反作用は大きさが等しく向きが逆</text>
+  <circle cx="202" cy="150" r="5" fill="#3d6b5c"/>
+  <circle cx="358" cy="150" r="5" fill="#3d6b5c"/>
+  <text x="168" y="146" font-size="11" fill="#3d6b5c">重心</text>
+  <text x="370" y="146" font-size="11" fill="#3d6b5c">重心</text>
+  <line x1="128" y1="238" x2="176" y2="238" stroke="#b08d3c" stroke-width="2.5"/>
+  <path d="M 176 238 l -10 -5 v 10 z" fill="#b08d3c"/>
+  <line x1="432" y1="238" x2="384" y2="238" stroke="#b08d3c" stroke-width="2.5"/>
+  <path d="M 384 238 l 10 -5 v 10 z" fill="#b08d3c"/>
+  <text x="105" y="278" font-size="11" fill="#7a5c14">足裏の摩擦力</text>
+  <text x="385" y="278" font-size="11" fill="#7a5c14">足裏の摩擦力</text>
+  <text x="40" y="300" font-size="11" fill="#5b6572">摩擦力の上限は F ≦ μN。接触点が高いほど、重心まわりのモーメントは大きい</text>
+</svg>
+<figcaption>押し合いの模式図。接触点では作用と反作用が等しい大きさで逆向きに働き、その力は身体を通って足裏の摩擦力と釣り合う。どちらが動くかは、接触点の力の大きさだけでなく、力の向きと高さ、重心の投影点と支持基底面の位置関係、足裏の摩擦の上限で決まる。</figcaption>
+</figure>
+
+<h2 id="sec-1">概要 — 接触は力の通り道を一本に絞る</h2>
+<p>打撃では接触は短く、力は力積として渡ります。これに対して組み合いでは接触が続き、力は持続的に伝わります。相手を押す力は、自分の足裏が地面を押す力への反作用として生まれ、脚・骨盤・体幹・腕を通って接触点へ届きます。相手の身体では、その力が体幹と脚を通って相手の足裏へ伝わり、地面との摩擦力と釣り合います。どこか一か所でも力の通り道が折れれば——肘が大きく曲がって腕だけで受ける、体幹がねじれて力が逃げる、足裏が滑る——接触点に届く力は小さくなります。運動連鎖の一般論は<a href="biomechanics-kinematic-chain.html">運動連鎖と地面反力</a>で扱っています。</p>
+<p>作用反作用の法則により、接触点で相手に加える力と、自分が相手から受ける力は、大きさが等しく向きが逆です。相手を強く押すことは、同じ大きさの力で自分が押し返されることと一体です。したがって押し合いの成否は、相手を動かす力の大きさと、自分が押し返されても姿勢を保てる条件の、両方で決まります。相手だけが一方的に力を受け続ける配置は、力学の上では存在しません。</p>
+<h2 id="sec-2">仕組み — 摩擦の上限、モーメント、支持基底面</h2>
+<p>水平方向の力を地面から受け取る上限は、静止摩擦力の上限F≦μNで決まります。μは足裏と床の間の摩擦係数、Nは足裏を地面に押し付ける垂直抗力です。たとえば体重70キログラムの人が、摩擦係数0.5の床に立つ場合、水平力の上限はおよそ0.5×70×9.8＝343ニュートンです。これは計算例であり、実際の摩擦係数は床材、履物、足裏の状態、荷重の分布で変わります。上限を超えれば足は滑ります。滑る前に姿勢が崩れる場合もあります。摩擦の基礎は<a href="biomechanics-ground-reaction.html">地面反力と摩擦</a>で扱っています。</p>
+<p>接触点の高さは、重心まわりのモーメントを決めます。水平力Fが重心より高い位置に加われば、身体を後ろへ倒そうとするモーメントはF×（接触点の高さ−重心の高さ）に比例して大きくなります。逆に、重心に近い高さで押されれば、倒すモーメントは小さく、身体は滑るか踏み直すかで対応しやすくなります。高い位置を押す・引く操作が崩しに効くのはこのためです。ただし押す側にとっても、高い位置へ力を出すには肩と体幹の配置が必要であり、自分の重心の投影点が支持基底面の前方へ寄りやすくなります。</p>
+<p>崩しの条件は、重心の投影点と支持基底面の関係で読むことができます。静止した状態では、投影点が支持基底面の内側にある限り身体は倒れません。外力を受けると、圧力中心が支持基底面の縁へ移動して踏ん張りますが、圧力中心は支持基底面の外へは出られません。必要な圧力中心の位置が縁を超える段階で、足を踏み直すか、倒れるか、接触を外すかの選択になります。動いている身体では、重心の位置だけでなく速度も関係します。重心が縁へ向かって速く動いていれば、投影点が内側にあっても踏み直しが必要になります。重心と支持基底面の基礎は<a href="biomechanics-jushin.html">重心と支持基底面</a>、投げにおける崩しの読み方は<a href="biomechanics-throwing-kuzushi.html">投げと崩しの力学</a>にまとめています。</p>
+<p>力の向きも同じだけ重要です。真横へ押す力は相手を水平に移動させようとしますが、斜め下へ押す力は、相手の足裏の垂直抗力を増やして摩擦の上限を上げ、相手をその場に留めやすくします。逆に斜め上へ引く・押し上げる力は、相手の垂直抗力を減らして摩擦の上限を下げ、足裏を軽くします。崩しの方向は、相手の足の配置で決まる支持基底面の形とも関係します。前後に足を開いた構えは前後方向に長く、左右方向に短い支持基底面をもちます。力の向きを支持基底面の短い方向へ合わせることは、同じ力で圧力中心を縁へ追い込む配置の選択です。</p>
+<h2 id="sec-3">武術動作への適用 — 押し合い、引き合い、接触点の移動</h2>
+<p>押し合いでは、力を出し続けることよりも、力の通り道を保つ配置が先に問題になります。後ろ足から前足へ荷重が移り、骨盤と体幹が接触点の方向を向き、腕が体幹と一体に近い形で力を伝える配置では、足裏の摩擦力を接触点まで届けやすくなります。逆に、腕だけを伸ばして押す形では、肩と肘の関節モーメントが大きくなり、相手の反作用を受けたときに腕が折れて力が逃げます。関節の硬さの配分については<a href="biomechanics-stiffness-relaxation.html">剛性調節と脱力</a>で扱っています。</p>
+<p>引き合いは押し合いと条件が異なります。引く力は相手の重心を自分の方へ、相手の支持基底面の前方へ導きます。相手が踏ん張って抵抗している状態では、引く力を急に緩めると、相手自身の踏ん張る力が相手を前へ運びます。抵抗の大きさとタイミングが、緩めた瞬間の相手の運動を決めます。引く側も反作用を受けます。相手を引く力と同じ大きさで自分は相手の方へ引かれるため、自分の足の配置と重心の位置が崩れれば、引き合いは自分の崩れに変わります。</p>
+<p>接触点を移動させることも、力の伝達を変えます。相手の腕の外側から触れるか内側から触れるかで、相手の肩関節まわりのモーメントの向きが変わります。両手で二点に触れれば、二つの力の組み合わせで相手の体幹に回転のモーメント（偶力）を作ることができます。偶力は重心を移動させずに身体の向きを変える作用をもち、足の配置と支持基底面の向きをずらす入口になります。接触が続く間は、力の大きさの変化そのものが相手の状態を知る手がかりにもなります。接触による知覚については<a href="biomechanics-reaction.html">反応時間と間合い</a>で触れています。</p>
+<h2 id="sec-4">研究知見 — 崩しと推手の測定から</h2>
+<p>柔道の投げを三次元動作解析で調べた研究では、黒帯の投げ手4名と受け手1名を対象に、払腰・背負投・大外刈における受け手の重心の運動量と力積が、崩し・作り・掛けの局面ごとに分析されました。払腰と大外刈では力積は崩しと作りの局面で大きく、背負投では力積が小さいまま受け手の前方への運動量が保たれていました。また、崩しの局面では受け手の抵抗が生じ、その抵抗が作りの局面を可能にする面があること、引き手で瞬間的に引いて受け手の重心を横へ動かし、反対向きの反応を引き出す戦略が考察されています（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3863919/">Imamura et al., 2006, <i>Journal of Sports Science and Medicine</i></a>）。対象は少人数であり、受け手は1名です。数値を一般化はできませんが、崩しが単に相手を倒す局面ではなく、相手の抵抗と運動量の向きを整える局面として測定されている点が参考になります。</p>
+<p>太極拳の推手における足の力を測定した研究では、男性実践者10名を対象に、相手のいる条件といない条件で、固定した構えの推手動作中の地面反力が計測されました。各足の垂直方向の地面反力の最大値は体重の88±6.1パーセント以下、両足の合計は体重の103±1.4パーセントでほぼ体重と等しく、水平方向の地面反力の平均ピーク値は左右方向で体重の12±2.8パーセント以下、前後方向で17±4.3パーセント以下でした（<a href="https://doi.org/10.1123/jab.29.4.395">Wong et al., 2013, <i>Journal of Applied Biomechanics</i></a>）。ゆっくりした推手の条件での値であり、強い押し合いの上限を示すものではありません。接触が続く稽古では、大きな衝撃ではなく、体重の範囲内の荷重移動と、体重の2割に満たない水平力のやり取りで動作が構成されていることが分かります。</p>
+<p>床の摩擦が押し引きに与える影響を調べた研究では、男性8名が摩擦特性の異なる床面で台車を押し引きし、手と地面の三次元力と姿勢が測定されました。発揮できる水平力そのものは床面で大きく変わりませんでしたが、必要な摩擦係数、地面反力の垂直・水平成分、手の垂直力、膝の屈曲と体幹の伸展といった姿勢は床面に応じて変化しました（<a href="https://pubmed.ncbi.nlm.nih.gov/16801229/">Boocock et al., 2006, <i>Ergonomics</i></a>）。人は摩擦の条件に合わせて、力の向きと姿勢を調整して対応することが示されています。組み合いでも、床の滑りやすさは力の大きさだけでなく、構えと力の向きの選び方を変える条件になります。</p>
+<p>組み合い競技における握りの力については、73名を対象に、標準的な握りと柔道・柔術に特有の握りで上肢の最大等尺性筋力が測定された研究があります。競技者は学生群より大きな力を発揮し、握りの種類によって発揮できる力が変わることが報告されています（<a href="https://pubmed.ncbi.nlm.nih.gov/37822971/">Escobar-Molina et al., 2023, <i>Frontiers in Sports and Active Living</i></a>）。接触点を保つ握りの力は、力の伝達の入口の条件であり、握る対象の形と太さによって同じ筋力でも伝わる力が変わります。</p>
+<h2 id="sec-5">稽古での確認 — 検証ドリル</h2>
+<ul>
+<li><strong>押す高さと踏ん張り</strong> — 相手と向き合い、肩の高さ、胸の高さ、腰の高さの順に、弱い力でゆっくり押します。相手がどの高さで踏み直しやすくなり、どの高さで圧力中心が縁へ寄る感覚が強いかを、双方で確認します。強い力は使わないでください。</li>
+<li><strong>力の向き</strong> — 同じ強さのつもりで、真横、斜め下、斜め上へ押す・引く操作を比べます。相手の足裏の重さの感覚と、踏み直しの起こりやすさの違いを記録します。</li>
+<li><strong>足の配置と崩れる方向</strong> — 前後に足を開いた構えと、左右に開いた構えで、弱い力の押しを受けます。支持基底面の短い方向へ押されたときの対応の違いを確認します。</li>
+<li><strong>引き合いと緩めるタイミング</strong> — 両手を取り合って軽く引き合い、合図で一方だけが力を緩めます。抵抗していた側の身体がどちらへ動き、踏み直しがどこへ出るかを観察します。転倒しない範囲の弱い力で行ってください。</li>
+<li><strong>床の条件</strong> — 滑りにくい床と、やや滑りやすい床で同じ押し合いを行い、構えの幅、身体の傾き、力の向きがどう変わるかを比べます。滑って転ぶ危険のある条件では行わないでください。</li>
+</ul>
+<h2 id="sec-6">経絡の物差しで見ると</h2>
+<p>伝統理論では、相手に触れた手から腕、体幹、脚へとつながる感覚は、手の三陰経・三陽経や足の経脈のラインの言葉で記述されることがあります。丹田や命門といった中医学の専門概念は、体幹の中心と腰まわりの意識の置き場所として語られます。作用反作用、摩擦の上限、圧力中心の記述は、接触の条件を定量化するものであり、特定の経絡の働きの証明ではありません。身体の中心の捉え方については<a href="keiraku-tanden.html">丹田と重心</a>、接触点の感覚については<a href="biomechanics-proprioception.html">固有感覚と位置覚</a>で扱っています。</p>
+<h2 id="sec-7">注意・限界</h2>
+<p>本記事のモデルは、身体を一つの剛体として単純化しています。実際の身体は多関節であり、足首・膝・股関節・体幹の戦略で圧力中心を動かし、腕の配置で接触点の力を変えます。摩擦係数の計算例は条件を定めた近似であり、実際の上限は床と足裏の組み合わせで変わります。引用した研究は、柔道の投げ、ゆっくりした推手、台車の押し引き、握りの等尺性筋力という異なる課題のものであり、組み合い全般へそのまま当てはめることはできません。押し合い・引き合いの稽古は、相手との合意のもと、弱い力から段階的に行い、転倒の危険がある場所では行わないでください。首や腰、肩に痛みがある場合は中止してください。</p>
+<div class="note"><p>組み合いは、接触点と二組の足裏を結ぶ力の回路です。相手に加える力と同じ大きさの反作用を自分も受け、水平力の上限は足裏の摩擦で決まり、崩れは重心の投影点と圧力中心が支持基底面の縁を越える条件で起こります。力の大きさだけでなく、向き、高さ、足の配置、緩めるタイミングが、力の伝達の結果を決めます。</p></div>
+<h2 class="next-title">次に読む</h2><div class="article-list next-read"><div class="article-card next-card"><a class="card-img" href="biomechanics-striking.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-striking.html">突きの力学</a></h3><p>突きを4局面に分解し、地面反力・連鎖・有効質量・回収がどう合流するかを通しで解説します。</p></div><div class="article-card next-card"><a class="card-img" href="biomechanics-weapons.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-weapons.html">武器の力学（木刀・杖の慣性とてこ）</a></h3><p>木刀や杖は、腕の先に回転の半径と慣性モーメントを付け加えます。先端速度、振り始めと止めにくさ、握る位置と打撃の中心を、慣性とてこの言葉で読みます。</p></div><div class="article-card next-card"><a class="card-img" href="biomechanics-kicking.html"><img src="img/top-biomechanics.jpg" alt="突きを放つ武術家と力の流れを示す曲線のイラスト" loading="lazy"></a><h3><a href="biomechanics-kicking.html">蹴りの力学</a></h3><p>支持脚の役割、骨盤回旋とピボット、鞭の原理。前蹴りと回し蹴りの違い、連続蹴りの反動管理も扱います。</p></div></div>
+<p><a href="biomechanics.html">バイオメカニクス一覧へ戻る</a></p>
+</div></div>
+</div></main>
+<footer class="site"><div class="wrap">
+<nav><a href="index.html">トップ</a><a href="about.html">団体紹介</a><a href="activities.html">活動</a><a href="biomechanics.html">バイオメカニクス</a><a href="keiraku.html">経絡と武術</a><a href="editorial-policy.html">編集方針</a></nav>
+<p>DMA武術ラボ（DMA）— 武術のバイオメカニクスと経絡をテーマに、武術の身体原理を研究・発信する団体のサイトです。</p>
+<p>© DMA DMA武術ラボ</p>
+</div></footer>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var doc = document.documentElement;
+  var path = location.pathname;
+  var isTop = /(^|\/)index\.html$/.test(path) || /\/$/.test(path);
+
+  /* 読書プログレスバー（トップ以外・全ページ共通JSで制御） */
+  var bar = null;
+  if(!isTop){
+    bar = document.createElement('div');
+    bar.className = 'progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(bar);
+  }
+  var header = document.querySelector('header.site');
+
+  /* パララックス／背景タイポ（PC幅のみ・reduced-motionでは無効） */
+  var pxEls = [], drEls = [];
+  if(!reduce && window.innerWidth > 640){
+    pxEls = Array.prototype.slice.call(document.querySelectorAll('[data-parallax]'));
+    drEls = Array.prototype.slice.call(document.querySelectorAll('[data-drift]'));
+  }
+
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    if(bar){
+      var h = doc.scrollHeight - window.innerHeight;
+      var p = h > 0 ? Math.min(1, y / h) : 0;
+      bar.style.transform = 'scaleX(' + p + ')';
+    }
+    if(header && !reduce) header.classList.toggle('scrolled', y > 40);
+    if(pxEls.length || drEls.length){
+      var vh = window.innerHeight;
+      pxEls.forEach(function(el){
+        var host = el.parentElement;
+        if(!host) return;
+        var r = host.getBoundingClientRect();
+        if(r.bottom < -100 || r.top > vh + 100) return;
+        var max = parseFloat(el.getAttribute('data-parallax')) || 20;
+        var off = (r.top + r.height / 2 - vh / 2) / vh;
+        var ty = Math.max(-max, Math.min(max, -off * max * 2));
+        el.style.translate = '0px ' + ty.toFixed(1) + 'px';
+      });
+      drEls.forEach(function(el){
+        var host = el.parentElement;
+        if(!host) return;
+        var r = host.getBoundingClientRect();
+        if(r.bottom < -100 || r.top > vh + 100) return;
+        var p = (vh - r.top) / vh;
+        var tx = (0.5 - p) * 72;
+        el.style.translate = tx.toFixed(1) + 'px 0px';
+      });
+    }
+    ticking = false;
+  }
+  function requestScroll(){
+    if(!ticking){ ticking = true; window.requestAnimationFrame(onScroll); }
+  }
+  window.addEventListener('scroll', requestScroll, {passive: true});
+  window.addEventListener('resize', requestScroll);
+  onScroll();
+
+  if(reduce) return;
+  doc.classList.add('js');
+
+  /* スクロールリビール（見出し=左から／画像=scale／表・note=fadeのみ／同親内でstagger） */
+  if(!('IntersectionObserver' in window)) return;
+  var targets = document.querySelectorAll('main h2, main .card, main .article-card, main figure, main .note, main .split, main .banner, main table');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold: 0.08, rootMargin: '0px 0px -4% 0px'});
+  var counts = {};
+  targets.forEach(function(el){
+    var kinds = ['reveal'];
+    if(el.tagName === 'H2') kinds.push('reveal-l');
+    else if(el.tagName === 'FIGURE') kinds.push('reveal-img');
+    else if(el.tagName === 'TABLE' || el.classList.contains('note')) kinds.push('reveal-fade');
+    kinds.forEach(function(c){ el.classList.add(c); });
+    var parent = el.parentElement;
+    var key = parent ? (parent.className + '|' + parent.tagName) : 'none';
+    var n = counts[key] || 0;
+    counts[key] = n + 1;
+    el.style.transitionDelay = Math.min(n, 5) * 70 + 'ms';
+    io.observe(el);
+  });
+
+  /* 目次：現在位置のハイライト（H2 を監視し、対応する目次リンクを強調） */
+  var tocLinks = document.querySelectorAll('.toc a[href^="#"], .toc-details a[href^="#"]');
+  if(tocLinks.length && 'IntersectionObserver' in window){
+    var linkMap = {};
+    tocLinks.forEach(function(a){
+      var id = a.getAttribute('href').slice(1);
+      (linkMap[id] = linkMap[id] || []).push(a);
+    });
+    var tio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!e.isIntersecting) return;
+        tocLinks.forEach(function(a){ a.classList.remove('active'); });
+        (linkMap[e.target.id] || []).forEach(function(a){ a.classList.add('active'); });
+      });
+    }, {rootMargin: '-15% 0px -70% 0px'});
+    document.querySelectorAll('main h2[id]').forEach(function(h){ tio.observe(h); });
+  }
+})();
+</script>
+</body>
+</html>
